@@ -1,0 +1,45 @@
+# Navigation
+
+- [🏠 Accueil](Home.md)
+- **0. Infos de base et Liens**
+  - [Infos de base et Liens](Infos_de_base_et_Liens.md)
+- **1. Client**
+  - [Client](Client.md)
+- **2. Projet**
+  - [Projet](Projet.md)
+- **3. Backlog**
+  - [Backlog](Backlog.md)
+- **4. Intégration**
+  - [Intégration](Integration.md)
+- **5. Sprints**
+  - [Sprints](Sprints.md)
+- **6. Technologies**
+  - [Technologies](Technologies.md)
+- **7. Méthodologie**
+  - [Méthodologie](Methodologie.md)
+- **8. Architecture / Schémas**
+  - [Architecture / Schémas](Architecture_Schemas.md)
+- **9. Testing**
+  - [Testing](Testing.md)
+- **10. Sécurité**
+  - [Sécurité](Securite.md)
+- **11. Hébergement - Déploiement**
+  - [Hébergement - Déploiement](Hebergement_Deployment.md)
+- **12. DevOps - CI/CD - Outils**
+  - [DevOps - CI/CD - Outils](DevOps_CICD.md)
+- **13. GDPR**
+  - [GDPR](GDPR.md)
+- **14. RSE**
+  - [RSE](RSE.md)
+- **15. À mettre en avant**
+  - [À mettre en avant](A_mettre_en_avant.md)
+- **16. Manuel d'installation**
+  - [Manuel d'installation](Manuel_installation.md)
+- **17. Ressources**
+  - [Ressources](Ressources.md)
+- **18. Résumés personnels**
+  - [Résumés personnels](Resumes_personnels.md)
+- **19. US personnelles + vidéos**
+  - [US personnelles + vidéos](US_personnelles_videos.md)
+- **20. Vidéo et screenshots du projet**
+  - [Vidéo et screenshots du projet](Video_screenshots.md)
