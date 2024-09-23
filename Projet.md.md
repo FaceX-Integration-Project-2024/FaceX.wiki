@@ -5,7 +5,7 @@ Il n'est pas toujours évident pour les professeurs de prendre les présences en
 - **Problèmes techniques** (outils défaillants, panne de matériel).
 - **Manque de temps** lors des sessions chargées.
 - **Oubli** ou mauvaise manipulation des outils de présence manuelle.
-- **Retards** accumulés à cause de la gestion manuelle des présences, créant des erreurs dans le suivi.
+- **Retards** des élèves ou des professeurs.
 
 Ces difficultés rendent la gestion des présences fastidieuse et peu fiable.
 
@@ -24,7 +24,7 @@ Le besoin est de créer un système automatisé qui puisse :
 Le projet consiste à développer un système de **caméra de reconnaissance faciale** qui enregistre automatiquement la présence des étudiants lorsqu'ils entrent dans la salle de classe. Le système compare les visages capturés avec une base de données préexistante des étudiants inscrits pour valider leur présence ou leur absence.
 
 **Fonctionnalités principales** :
-1. **Capture d’image** via une caméra installée dans la salle de classe.
+1. **Capture d’image** via une(plusieurs) caméra(s).
 2. **Reconnaissance faciale** pour identifier les étudiants présents.
 3. **Enregistrement des présences** dans un tableau de bord accessible par les enseignants et administrateurs.
 4. **Rapports de présences** avec options d’exportation pour une analyse plus poussée.
@@ -51,7 +51,7 @@ Le projet doit répondre à certaines contraintes :
   
 - **Technologiques** :
   - Utilisation d'algorithmes de reconnaissance faciale **fiables** et respectueux des normes éthiques.
-  - Intégration à une base de données sécurisée pour stocker les informations sensibles (données biométriques, présences).
+  - Intégration à une base de données sécurisée pour stocker les informations sensibles (données biométriques, présences,...).
 
 - **Financières** :
   - Le coût du matériel (caméra, serveur) et du développement logiciel doit être **raisonnable** et adapté au budget disponible.
