@@ -6,7 +6,7 @@
 - **1. Client**
   - [Client](Client.md)
 - **2. Description du projet**
-  - [Projet](Projet.md)
+  - [Description du Projet](Projet.md)
 - **3. Backlog**
   - [Backlog](Backlog.md)
 - **4. Intégration**
