@@ -1,6 +1,6 @@
 # 6. Technologies
 
-### Reconnaissance Faciale et Capture d'Image**
+### Reconnaissance Faciale et Capture d'Image
 Outils capables de capturer des images à partir des caméras et de les traiter pour la reconnaissance faciale.
 
 - **Langage :**
