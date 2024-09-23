@@ -14,7 +14,7 @@ Outils capables de capturer des images à partir des caméras et de les traiter 
   - **Caméras compatibles avec Raspberry Pi** ou des caméras IP standard.
   - **Raspberry Pi** : pour un système embarqué léger (ou serveur local).
 
-### Backend et Gestion des Données**
+### Backend et Gestion des Données
 Le backend gérera l'application métier : l’enregistrement des présences, la gestion des utilisateurs, et la sécurité des données.
 
 - **Langage :**
@@ -27,11 +27,11 @@ Le backend gérera l'application métier : l’enregistrement des présences, la
 - **Technologie de Conteneurisation** :
   - **Docker** : pour isoler et faciliter le déploiement du backend et des services associés (base de données, APIs).
 
-### Interface Utilisateur (Frontend)**
+### Interface Utilisateur (Frontend)
 L’interface utilisateur permettra aux enseignants et administrateurs d’accéder aux présences, aux statistiques et à la gestion des profils.
 
 
-### Sécurité et Authentification**
+### Sécurité et Authentification
 Pour sécuriser les données personnelles et garantir la conformité au RGPD, plusieurs technologies de sécurité sont nécessaires.
 
 - **Authentification et Autorisation**
@@ -41,7 +41,7 @@ Pour sécuriser les données personnelles et garantir la conformité au RGPD, pl
 - **Contrôles d'accès :**
   - Mise en place de rôles utilisateurs avec des droits différenciés (enseignants, administrateurs).
 
-### Déploiement et Infrastructure**
+### Déploiement et Infrastructure
 Le déploiement de l’application nécessite des technologies capables de gérer le serveur et l’infrastructure réseau.
 
 - **Serveur de Déploiement :**
@@ -56,7 +56,7 @@ Le déploiement de l’application nécessite des technologies capables de gére
 - **Automatisation et CI/CD :**
   - **GitHub Actions** : pour automatiser le déploiement continu et les tests.
 
-### Rapports et Statistiques**
+### Rapports et Statistiques
 Le système de reporting et de visualisation des statistiques des présences nécessitera des outils pour générer des rapports et exporter les données.
 
 - **Librarie de visualisation** :
