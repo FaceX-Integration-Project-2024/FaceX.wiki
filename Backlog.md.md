@@ -20,7 +20,7 @@ Epic 5 (Docker) : Déployer l’application sur un Raspberry Pi avec Docker pour
 Epic 3 (Automatisation par horaires) : Implémenter les fonctionnalités basiques d’automatisation après le MVP.
 
 ### C. Liste ordonnée des User Stories
-==**Format à Respecter :**==
+__**Format à Respecter :**__
 1. **US-001** : Titre de la User Story
    - Description :
    - Epic associé :
