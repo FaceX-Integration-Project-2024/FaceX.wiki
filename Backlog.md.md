@@ -79,7 +79,7 @@
 - Dès qu'un cours commence elles s'enclenchent et note les présences des élèves même des retardataires. (Fermer la porte ou changement manuel, si jamais le prof ne tolère pas les retards. ) 
 - Le professeur à toujours accès à une interface qui permet de voir les statistiques en fonction de son cours. Ce qui nécessite une gestion des locaux, des comptes prof
 
-** Réaliste :** 
+**Réaliste :** 
 Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra consisterait à développer un système de **reconnaissance faciale basique** capable d'identifier les élèves lorsqu'ils passent devant la caméra, puis d'enregistrer automatiquement leur présence dans une base de données hébergée sur le Raspberry Pi. L'interface Web permettrait aux enseignants de consulter les présences en temps réel et d'accéder à des statistiques simples, comme les jours de présence ou d'absence d'un élève. Le système fonctionnerait principalement avec une seule caméra, sans automatisation complexe par horaire, mais offrirait la possibilité d'améliorer ces fonctionnalités dans le futur (comme l'automatisation des présences par horaires de cours et la gestion de plusieurs caméras).
 
 **N.B. :** `Ne Pas Hésiter à penser plus loin que le projet : Si nous devions créer un produit avec toutes les fonctionnalités rêvées. Toutes Les US doivent être répertoriées. Voir au dessus.`
