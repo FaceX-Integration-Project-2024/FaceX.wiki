@@ -34,6 +34,11 @@
     - Définir les outils et la façon de travailler en équipe :white_check_mark: 
     - Se renseigner et commencer à avancer
 
+- **Planning Meeting 0** :
+  - Définition du projet
+  - Technologies
+  - EPICs US Définition
+  - Demande Client
 
 Fin du sprint : 3 octobre
 
