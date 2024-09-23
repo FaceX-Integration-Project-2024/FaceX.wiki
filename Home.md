@@ -5,7 +5,7 @@ Bienvenue dans le Wiki du projet de reconnaissance faciale pour la gestion des p
 ## Table des matières
 1. [Infos de base et Liens](Infos_de_base_et_Liens.md)
 2. [Client](Client.md)
-3. [Projet](Projet.md)
+3. [Description du projet](Projet.md)
 4. [Backlog](Backlog.md)
 5. [Intégration](Integration.md)
 6. [Sprints](Sprints.md)
