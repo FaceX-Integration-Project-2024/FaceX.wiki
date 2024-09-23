@@ -61,7 +61,11 @@
 - Gestion des horaires pour chaque classe et ajustement automatique des fenêtres de capture.
 - Suivi des retards en fonction des horaires de cours.
 
-** Plan d'action pour le LOW MVP**
+
+
+## C. Définition du projet : 
+
+**Plan d'action pour le LOW MVP**
 - Savoir identifier un élève via une image donnée au logiciel. 
 - Inscrire cette identification comme une présence dans la base de donnée. 
 
@@ -80,7 +84,7 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
 **N.B. :** `Ne Pas Hésiter à penser plus loin que le projet : Si nous devions créer un produit avec toutes les fonctionnalités rêvées. Toutes Les US doivent être répertoriées. Voir au dessus.`
 
-## C. Liste ordonnée des User Stories
+## D. Liste ordonnée des User Stories
 `**Format à Respecter :**`
 1. **US-[numéro d'Epic].[numéro d'US]** : Titre de la User Story
    - **Description** : 
