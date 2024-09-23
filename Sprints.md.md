@@ -18,6 +18,13 @@
 
 
 ### Sprint 1 : 
+
+- **Planning Meeting 0** : 23 septembre 2024
+  - Définition du projet
+  - Technologies
+  - EPICs US Définition
+  - Demande Client
+
 - **Coaching** : 26 septembre
   - **Activités prévues** :
     - Sprint Planning 1
@@ -34,11 +41,7 @@
     - Définir les outils et la façon de travailler en équipe :white_check_mark: 
     - Se renseigner et commencer à avancer
 
-- **Planning Meeting 0** :
-  - Définition du projet
-  - Technologies
-  - EPICs US Définition
-  - Demande Client
+
 
 Fin du sprint : 3 octobre
 
