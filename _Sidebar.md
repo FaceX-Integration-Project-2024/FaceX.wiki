@@ -5,8 +5,8 @@
   - [Infos de base et Liens](Infos_de_base_et_Liens.md)
 - **1. Client**
   - [Client](Client.md)
-- **2. Description du projet**
-  - [Description du Projet](Projet.md)
+- **2. Description des besoins du projet**
+  - [Description des besoins du Projet](Projet.md)
 - **3. Backlog**
   - [Backlog](Backlog.md)
 - **4. Intégration**
