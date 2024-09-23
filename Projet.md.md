@@ -1,16 +1,64 @@
-# 2. Projet
+# 2. Description du Projet
 
-### A. Description textuelle complète
-Description du projet, ses objectifs et ce qu'il vise à accomplir.
+## Contexte
+Il n'est pas toujours évident pour les professeurs de prendre les présences en raison de plusieurs obstacles tels que :
+- **Problèmes techniques** (outils défaillants, panne de matériel).
+- **Manque de temps** lors des sessions chargées.
+- **Oubli** ou mauvaise manipulation des outils de présence manuelle.
+- **Retards** accumulés à cause de la gestion manuelle des présences, créant des erreurs dans le suivi.
 
-### A (suite). Maquettes ou schémas
-Ajoutez des maquettes, diagrammes ou schémas.
+Ces difficultés rendent la gestion des présences fastidieuse et peu fiable.
 
-### B. Objectif / valeur ajoutée pour le client
-Quels sont les bénéfices pour le client et comment ce projet se différencie des solutions existantes ?
+---
 
-### C. Liste des contraintes
-- Techniques : 
-- Financières : 
-- Technologiques : 
-- Utilisateurs : 
+## Description du besoin
+Le besoin est de créer un système automatisé qui puisse :
+- **Capturer les présences** des étudiants de manière fiable et rapide, sans intervention manuelle répétée.
+- **Réduire les erreurs** liées aux oublis, aux retards ou aux mauvaises manipulations.
+- **Optimiser le temps des enseignants** en automatisant la gestion des présences, leur permettant ainsi de se concentrer sur l'enseignement.
+- **Assurer la confidentialité et la sécurité des données** conformément aux réglementations en vigueur (GDPR).
+
+---
+
+## Idée du projet
+Le projet consiste à développer un système de **caméra de reconnaissance faciale** qui enregistre automatiquement la présence des étudiants lorsqu'ils entrent dans la salle de classe. Le système compare les visages capturés avec une base de données préexistante des étudiants inscrits pour valider leur présence ou leur absence.
+
+**Fonctionnalités principales** :
+1. **Capture d’image** via une caméra installée dans la salle de classe.
+2. **Reconnaissance faciale** pour identifier les étudiants présents.
+3. **Enregistrement des présences** dans un tableau de bord accessible par les enseignants et administrateurs.
+4. **Rapports de présences** avec options d’exportation pour une analyse plus poussée.
+5. **Gestion des utilisateurs** pour ajouter ou modifier les profils des étudiants dans le système.
+
+---
+
+## Objectif / valeur ajoutée du projet pour le client
+L'objectif du projet est de **simplifier** et **fiabiliser** la gestion des présences grâce à une solution moderne et automatisée.
+
+**Valeur ajoutée** :
+- **Gains de temps** pour les enseignants, qui n'auront plus besoin de prendre les présences manuellement.
+- **Réduction des erreurs humaines** liées à l'enregistrement manuel.
+- **Suivi en temps réel** des présences et retards.
+- **Système sécurisé et conforme aux réglementations**, garantissant la confidentialité des données personnelles (GDPR).
+
+---
+
+## Contraintes
+Le projet doit répondre à certaines contraintes :
+- **Techniques** :
+  - La caméra et le système de reconnaissance faciale doivent être **précis** et **rapides** pour éviter tout retard dans le processus de validation.
+  - Le système doit pouvoir fonctionner dans des environnements avec **différents niveaux de luminosité** ou **angles de caméra**.
+  
+- **Technologiques** :
+  - Utilisation d'algorithmes de reconnaissance faciale **fiables** et respectueux des normes éthiques.
+  - Intégration à une base de données sécurisée pour stocker les informations sensibles (données biométriques, présences).
+
+- **Financières** :
+  - Le coût du matériel (caméra, serveur) et du développement logiciel doit être **raisonnable** et adapté au budget disponible.
+  
+- **Réglementaires** :
+  - Conformité avec les régulations de **protection des données (GDPR)**, incluant la gestion des droits des utilisateurs (droit à l'oubli, suppression des données).
+  
+- **Utilisateurs** :
+  - Le système doit être **simple d'utilisation** pour les enseignants et administrateurs, avec une interface intuitive.
+  - Le respect de la **vie privée** des étudiants doit être garanti, en assurant la transparence sur l’utilisation de leurs données.
