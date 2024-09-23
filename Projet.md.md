@@ -1,4 +1,4 @@
-# 2. Description du Projet
+# 2. Description des besoins du Projet
 
 ## Contexte
 Il n'est pas toujours évident pour les professeurs de prendre les présences en raison de plusieurs obstacles tels que :
