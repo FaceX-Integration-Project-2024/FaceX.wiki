@@ -108,6 +108,7 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
    **TT-3.2** :  Rendre l'actualisation du site automatique lorsqu'une personne passe devant la caméra, afin de rendre le site plus intuitif.
 
+### EPIC 6 
    **US-6.1** : Hachage des données
    - **Description** : "En tant qu'étudiant, je souhaite que les données me concernant dans la base de données soient chiffrées afin de protéger mes données personnelles sensibles". Hachage des données sensibles dans la base de données (mot de passe).
    - **Critères d'acceptation** : visualisation des données hachés dans la db
