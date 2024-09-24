@@ -86,10 +86,12 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
 ## D. Liste ordonnée des User Stories
 `**Format à Respecter :**`
-1. **US-[numéro d'Epic].[numéro d'US]** : Titre de la User Story
+**US-[numéro d'Epic].[numéro d'US]** : Titre de la User Story
    - **Description** : 
    - **Critères d'acceptation** : 
    - **Priorité** : (TH, H, M, F)
    - **Définition of Done** : 
    - **Dépendances** : (si applicable)
+
+### EPIC 1 
 
