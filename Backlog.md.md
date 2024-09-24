@@ -86,14 +86,15 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
 ## D. Liste ordonnée des User Stories
 `**Format à Respecter :**`
-1. **US-[numéro d'Epic].[numéro d'US]** : Titre de la User Story
+**US-[numéro d'Epic].[numéro d'US]** : Titre de la User Story
    - **Description** : 
    - **Critères d'acceptation** : 
    - **Priorité** : (TH, H, M, F)
    - **Définition of Done** : 
    - **Dépendances** : (si applicable)
 
-   **US-3.1** : site web
+### EPIC 3
+**US-3.1** : site web
    - **Description** : "En tant qu'enseignant, je souhaite pouvoir consulter les présences afin de vérifier une erreur de détection." Création d'une page web hébergée sur un serveur privé permettant de visualiser la présence des élèves. Dans un premier temps, affichage du prénom de l'élève en vert lorsqu'il est présent. Une API (GET) est nécessaire pour la récupération des informations dans la base de données.
    - **Critères d'acceptation** : Vérification de la vraisemblance des données avec la base de données
    - **Priorité** : H
