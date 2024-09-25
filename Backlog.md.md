@@ -209,6 +209,25 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
    - **Critère d'acceptation** : lorsque l'utilisateur souhaite effacer ses données, la DB est vidé de toutes données le concernant.
    - **Priorité** : F 
 
+### EPIC 7
+
+---
+
+**US-7.1** : Déploiement de l'application
+   - **Description** : "En tant que développeur, je souhaite déployer l'application sur un ordinateur monocarte ou un serveur Docker afin d'assurer un environnement stable et portable pour l'exécution de l'application." Certaines actions de maintenance sont nécessaires afin de faciliter la gestion et la mise à jour de l'infrastructure.
+   - **Critères d'acceptation** : visualisation du déploiement de l'application via Docker sur un Raspberry Pi ou un serveur local.
+   - **Priorité** : H
+
+**US-7.2** : Gestion de la base de données et des services associés.
+   - **Description** : “En tant que développeur, je souhaite gérer la base de données et les services associés afin de garantir la persistance et l’accessibilité des données.” Cela inclut la gestion des conteneurs, des services Web, du cache, et d’autres composants essentiels pour assurer une disponibilité continue et une performance optimale des données.
+   - **Critères d'acceptation** : La base de données et les services associés doivent être configurés, sécurisés, optimisés, documentés et accessibles via des API.
+   - **Priorité** : H
+
+**US-7.3** : Configuration des services de gestion des caméras.
+   - **Description** : “En tant que développeur, je souhaite configurer l’infrastructure pour prendre en charge des fonctionalités avancées afin de permettre une surveillance et une gestion efficaces des différents sites.” Cette infrastructure devra être capable d'acceuillir un système qui prend en charge plusieurs caméras et localisations dans le futur.
+   - **Critères d'acceptation** : La préparation de l'infrastructure doit permettre le déploiement futur de l'application sur un Raspberry Pi ou un serveur local via Docker, avec les conteneurs et services prêts à être utilisés.
+   - **Priorité** : M
+
 ### **EPIC 8 : Notifications et Alertes**
 
 ---
