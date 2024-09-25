@@ -106,11 +106,6 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
 - **Priorité :** TH (Très Haute)
 
-- **Définition of Done :**
-  - Les caméras sont installées et capturent correctement les images.
-  - Les images sont envoyées pour vérification d’identité.
-  - Les caméras fonctionnent en continu pendant les cours.
-
 - **Dépendances :** Aucune
 
 #### **US-1.2 : Reconnaissance des visages des étudiants pour l'identification**
@@ -124,11 +119,6 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
   - Si un étudiant n'est pas reconnu, une notification d'erreur doit être envoyée aux responsables de la classe.
 
 - **Priorité :** TH (Très Haute)
-
-- **Définition of Done :**
-  - Les étudiants sont correctement identifiés à partir des images capturées.
-  - Les présences sont enregistrées automatiquement après identification.
-  - Les erreurs de reconnaissance sont gérées de manière appropriée.
 
 - **Dépendances :** US-1.1 (Capturer les images des étudiants via des caméras)
 
@@ -144,10 +134,6 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
   - Des tests doivent démontrer l'efficacité de la reconnaissance faciale dans diverses conditions d'éclairage.
 
 - **Priorité :** H (Haute)
-
-- **Définition of Done :**
-  - Les images des étudiants sont capturées avec clarté dans toutes les situations d'éclairage.
-  - La précision de la reconnaissance faciale est garantie à un niveau constant, peu importe les conditions d'éclairage.
 
 - **Dépendances :** US-1.1 (Capturer les images des étudiants via des caméras)
 
