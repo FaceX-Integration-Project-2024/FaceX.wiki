@@ -178,7 +178,8 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
    - **Critères d'acceptation** : lorsque l'on clique sur l'étudiant, nous sommes redirigés sur la page des présences de l'étudiant. Cette page doit contenir les données correctes de l'étudiant.
    - **Priorité** : M
 
-   **TT-3.2** :  Rendre l'actualisation du site automatique lorsqu'une personne passe devant la caméra, afin de rendre le site plus intuitif.
+**TT-3.2** :  Rendre l'actualisation du site automatique lorsqu'une personne passe devant la caméra, afin de rendre le site plus intuitif.
+
 ---
 ### EPIC 6 
    **US-6.1** : Hachage des données pour augmenter la confidentialité des données clients
@@ -195,6 +196,7 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
    - **Description** : "En tant qu'utilisateur, je souhaite que les données me concernant soient effacées lorsque je n'utilise plus le site web afin de protéger mes données personnelles." Donner la possibilité à l'utilisateur de supprimer ses données personnelles dans la base de données. Une API DELETE sera nécessaire. Attention à tester cette fonctionnalité dans une base de données temporaire pour éviter une perte de données.
    - **Critère d'acceptation** : lorsque l'utilisateur souhaite effacer ses données, la DB est vidé de toutes données le concernant.
    - **Priorité** : F 
+
 ---
 ### EPIC 7
 
