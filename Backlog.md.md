@@ -167,9 +167,9 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 **TT-3.2** :  Rendre l'actualisation du site automatique lorsqu'une personne passe devant la caméra, afin de rendre le site plus intuitif.
 
 ---
-### **EPIC 5 : Rapports et Statistiques**
+### **EPIC 5** **: Rapports et Statistiques**
 
-#### **US-5.1 : *Une page statistique.*
+#### **US-5.1** : *Une page statistique.*
 
 - **Description :**  
 En tant que prof, je voudrait avoir accès à une page statistique sur l'onglet de mon site. Sur cet onglet, je pourrait voir une liste des étudiants avec un bref résumé de leur présence à côte. En cliquant sur un étudiant j'aurais accès à des information plus précises sur sa présence en cours. Sur cette page, je trouverais aussi les boutons de téléchargent des rapports généré automatiquement pour soit tous les élèves, soit chaque élevé individuellement. L'ordre du tableau des étudiants peut être trier sur le nombre de présences (croisant/non croisant) ou le nom.
@@ -182,8 +182,8 @@ En tant que prof, je voudrait avoir accès à une page statistique sur l'onglet 
 - **Priorité :** M (Moyen)
 
 - **Dépendances :** Une base de données avec les présences et la page du site des statistiques doit déjà être déjà effectuer 
-- 
-#### **US-5.2 : *Génération de rapports de présences (quotidiens, hebdomadaires, mensuels).*
+
+#### **US-5.2** : *Génération de rapports de présences (quotidiens, hebdomadaires, mensuels).*
 
 - **Description :**  
   En tant que prof je souhaite pouvoir facilement récupérer des rapports précis et compréhensible en une vision rapide . Ces rapports doivent pouvoir se télécharger par un seul click sur une icone téléchargent. Nous devons pouvoir choisir entre le téléchargent des du rapport d'un seul élevé où bien de la classe tout entière. Le choix de la période demandée doit etre modifiable (quotidiens, hebdomadaires, mensuels). 
