@@ -93,6 +93,91 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
    - **Définition of Done** : 
    - **Dépendances** : (si applicable)
 
+### **EPIC 1 : Capture et Reconnaissance Faciale**
+
+---
+
+#### **US-1.1 : Capturer les images des étudiants via des caméras**
+
+- **Description :**  
+  En tant qu'école, nous devons avoir des caméras aux entrées des salles de classe pour capturer automatiquement les images des étudiants lorsqu'ils entrent, afin de faciliter la gestion des présences.
+
+- **Critères d'acceptation :**
+  - Les caméras doivent capturer des images claires des visages des étudiants à leur arrivée.
+  - Les images doivent être comparées avec la liste des étudiants inscrits.
+  - Les caméras doivent fonctionner pendant les horaires de cours.
+
+- **Priorité :** TH (Très Haute)
+
+- **Définition of Done :**
+  - Les caméras sont installées et capturent correctement les images.
+  - Les images sont envoyées pour vérification d’identité.
+  - Les caméras fonctionnent en continu pendant les cours.
+
+- **Dépendances :** Aucune
+
+---
+
+#### **US-1.2 : Reconnaissance des visages des étudiants pour l'identification**
+
+- **Description :**  
+  En tant qu'école, nous avons besoin d'une technologie de reconnaissance faciale pour identifier automatiquement les étudiants à partir des images capturées, afin de gérer efficacement les présences.
+
+- **Critères d'acceptation :**
+  - L'algorithme doit identifier les étudiants avec un taux de réussite de 95% minimum.
+  - Les étudiants reconnus doivent être marqués présents automatiquement.
+  - Si un étudiant n'est pas reconnu, une notification d'erreur doit être envoyée aux responsables de la classe.
+
+- **Priorité :** TH (Très Haute)
+
+- **Définition of Done :**
+  - Les étudiants sont correctement identifiés à partir des images capturées.
+  - Les présences sont enregistrées automatiquement après identification.
+  - Les erreurs de reconnaissance sont gérées de manière appropriée.
+
+- **Dépendances :** US-1.1 (Capturer les images des étudiants via des caméras)
+
+---
+
+#### **US-1.3 : Améliorer la reconnaissance faciale dans diverses conditions d'éclairage**
+
+- **Description :**  
+  En tant qu'enseignant, je veux que la reconnaissance faciale fonctionne correctement dans toutes les conditions d'éclairage, afin que les présences soient enregistrées avec précision, même si la luminosité change.
+
+- **Critères d'acceptation :**
+  - Les caméras doivent capturer des images nettes des étudiants, quelles que soient les conditions d'éclairage.
+  - La précision de la reconnaissance faciale doit rester supérieure à 95%, même en cas de variations de luminosité.
+  - Des tests doivent démontrer l'efficacité de la reconnaissance faciale dans diverses conditions d'éclairage.
+
+- **Priorité :** H (Haute)
+
+- **Définition of Done :**
+  - Les images des étudiants sont capturées avec clarté dans toutes les situations d'éclairage.
+  - La précision de la reconnaissance faciale est garantie à un niveau constant, peu importe les conditions d'éclairage.
+
+- **Dépendances :** US-1.1 (Capturer les images des étudiants via des caméras)
+
+#### **US-1.4 : Permettre aux étudiants de vérifier leur présence enregistrée**
+
+- **Description :**  
+  En tant qu'étudiant, je souhaite pouvoir vérifier si ma présence a bien été enregistrée après être entré en classe, afin de m'assurer que je ne suis pas marqué comme absent par erreur.
+
+- **Critères d'acceptation :**
+  - L’étudiant doit pouvoir consulter son statut de présence sur une application ou un portail web après avoir été reconnu.
+  - Si l’étudiant n’est pas marqué présent, il doit avoir la possibilité de signaler une erreur.
+  - La consultation doit être possible immédiatement après la reconnaissance faciale.
+
+- **Priorité :** M (Moyenne)
+
+- **Définition of Done :**
+  - Les étudiants peuvent vérifier leur statut de présence en temps réel.
+  - Ils peuvent signaler une absence non justifiée à l’administration.
+
+- **Dépendances :** US-1.2 (Reconnaissance des visages des étudiants pour l'identification)
+
+---
+
+
 ### EPIC 3
 **US-3.1** : site web
    - **Description** : "En tant qu'enseignant, je souhaite pouvoir consulter les présences afin de vérifier une erreur de détection." Création d'une page web hébergée sur un serveur privé permettant de visualiser la présence des élèves. Dans un premier temps, affichage du prénom de l'élève en vert lorsqu'il est présent. Une API (GET) est nécessaire pour la récupération des informations dans la base de données.
@@ -123,3 +208,65 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
    - **Description** : "En tant qu'utilisateur, je souhaite que les données me concernant soient effacées lorsque je n'utilise plus le site web afin de protéger mes données personnelles." Donner la possibilité à l'utilisateur de supprimer ses données personnelles dans la base de données. Une API DELETE sera nécessaire. Attention à tester cette fonctionnalité dans une base de données temporaire pour éviter une perte de données.
    - **Critère d'acceptation** : lorsque l'utilisateur souhaite effacer ses données, la DB est vidé de toutes données le concernant.
    - **Priorité** : F 
+
+### **EPIC 8 : Notifications et Alertes**
+
+---
+
+#### **US-8.1 : Alerter les enseignants en cas d'élèves absents ou en retard**
+
+- **Description :**  
+  En tant qu'enseignant, je dois recevoir une alerte lorsque des élèves sont absents ou en retard afin que je puisse gérer rapidement les présences en classe.
+
+- **Critères d'acceptation :**
+  - Une alerte est envoyée dans les 5 minutes après la détection d'une absence ou d'un retard.
+  - L'alerte doit inclure le nom de l’élève et l’heure à laquelle il aurait dû être en classe.
+  - L'enseignant reçoit les alertes via une application dédiée ou par email.
+
+- **Priorité :** H (Haute)
+
+- **Définition of Done :**
+  - Les enseignants reçoivent les alertes rapidement et contiennent toutes les informations nécessaires.
+  - Les retards et absences sont enregistrés avec exactitude.
+
+- **Dépendances :** US-1.2 (Reconnaissance des visages des étudiants pour l'identification)
+
+---
+
+#### **US-8.2 : Informer les étudiants en cas d'absences répétées**
+
+- **Description :**  
+  En tant qu'étudiant, je dois recevoir une notification après plusieurs absences consécutives afin d’être informé de ma situation et incité à venir en classe régulièrement.
+
+- **Critères d'acceptation :**
+  - Une notification est envoyée à l'étudiant après un nombre défini d'absences (par exemple, 3 absences consécutives).
+  - La notification doit rappeler à l'étudiant le nombre d'absences et l’importance de la régularité.
+  - L'étudiant reçoit la notification sur son compte étudiant ou par email.
+
+- **Priorité :** M (Moyenne)
+
+- **Définition of Done :**
+  - Les étudiants reçoivent les notifications après un seuil défini d'absences.
+  - Le nombre d'absences est calculé avec précision.
+
+- **Dépendances :** US-8.1 (Alerter les enseignants en cas d'élèves absents ou en retard)
+
+---
+
+#### **US-8.3 : Envoyer un rappel aux enseignants sur les présences des élèves**
+
+- **Description :**  
+  En tant qu'enseignant, je souhaite recevoir un rapport hebdomadaire sur l'état des présences et absences des élèves pour avoir une vue d'ensemble de la participation en classe.
+
+- **Critères d'acceptation :**
+  - L’enseignant reçoit un rapport chaque semaine avec la liste des élèves présents, absents ou en retard.
+  - Le rapport est consultable via une application ou envoyé par email.
+  - Le rapport doit être mis à jour en temps réel en fonction des événements de la semaine.
+
+- **Priorité :** M (Moyenne)
+
+- **Définition of Done :**
+  - Les enseignants reçoivent des rapports précis chaque semaine.
+  - Les informations contenues dans les rapports reflètent fidèlement les présences et absences de la semaine.
+
+- **Dépendances :** Aucune
