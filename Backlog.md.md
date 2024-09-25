@@ -91,10 +91,8 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
    - **Critères d'acceptation** : 
    - **Priorité** : (TH, H, M, F)
    - **Dépendances** : (si applicable)
-
-### **EPIC 1 : Capture et Reconnaissance Faciale**
-
 ---
+### **EPIC 1 : Capture et Reconnaissance Faciale**
 
 #### **US-1.1 : Capturer les images des étudiants via des caméras**
 
@@ -115,8 +113,6 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
 - **Dépendances :** Aucune
 
----
-
 #### **US-1.2 : Reconnaissance des visages des étudiants pour l'identification**
 
 - **Description :**  
@@ -136,7 +132,6 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
 - **Dépendances :** US-1.1 (Capturer les images des étudiants via des caméras)
 
----
 
 #### **US-1.3 : Améliorer la reconnaissance faciale dans diverses conditions d'éclairage**
 
@@ -168,15 +163,8 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
 - **Priorité :** M (Moyenne)
 
-- **Définition of Done :**
-  - Les étudiants peuvent vérifier leur statut de présence en temps réel.
-  - Ils peuvent signaler une absence non justifiée à l’administration.
-
 - **Dépendances :** US-1.2 (Reconnaissance des visages des étudiants pour l'identification)
-
 ---
-
-
 ### EPIC 3
 **US-3.1** : interface utilisateur via un site web 
    - **Description** : "En tant qu'enseignant, je souhaite pouvoir consulter les présences afin de vérifier une erreur de détection." Création d'une page web hébergée sur un serveur privé permettant de visualiser la présence des élèves. Dans un premier temps, affichage du prénom de l'élève en vert lorsqu'il est présent. Une API (GET) est nécessaire pour la récupération des informations dans la base de données.
@@ -191,7 +179,7 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
    - **Priorité** : M
 
    **TT-3.2** :  Rendre l'actualisation du site automatique lorsqu'une personne passe devant la caméra, afin de rendre le site plus intuitif.
-
+---
 ### EPIC 6 
    **US-6.1** : Hachage des données pour augmenter la confidentialité des données clients
    - **Description** : "En tant qu'étudiant, je souhaite que les données me concernant dans la base de données soient chiffrées afin de protéger mes données personnelles sensibles". Hachage des données sensibles dans la base de données (mot de passe).
@@ -207,10 +195,8 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
    - **Description** : "En tant qu'utilisateur, je souhaite que les données me concernant soient effacées lorsque je n'utilise plus le site web afin de protéger mes données personnelles." Donner la possibilité à l'utilisateur de supprimer ses données personnelles dans la base de données. Une API DELETE sera nécessaire. Attention à tester cette fonctionnalité dans une base de données temporaire pour éviter une perte de données.
    - **Critère d'acceptation** : lorsque l'utilisateur souhaite effacer ses données, la DB est vidé de toutes données le concernant.
    - **Priorité** : F 
-
-### EPIC 7
-
 ---
+### EPIC 7
 
 **US-7.1** : Déploiement de l'application
    - **Description** : "En tant que développeur, je souhaite déployer l'application sur un ordinateur monocarte ou un serveur Docker afin d'assurer un environnement stable et portable pour l'exécution de l'application." Certaines actions de maintenance sont nécessaires afin de faciliter la gestion et la mise à jour de l'infrastructure.
@@ -226,10 +212,8 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
    - **Description** : “En tant que développeur, je souhaite configurer l’infrastructure pour prendre en charge des fonctionalités avancées afin de permettre une surveillance et une gestion efficaces des différents sites.” Cette infrastructure devra être capable d'acceuillir un système qui prend en charge plusieurs caméras et localisations dans le futur.
    - **Critères d'acceptation** : La préparation de l'infrastructure doit permettre le déploiement futur de l'application sur un Raspberry Pi ou un serveur local via Docker, avec les conteneurs et services prêts à être utilisés.
    - **Priorité** : M
-
-### **EPIC 8 : Notifications et Alertes**
-
 ---
+### **EPIC 8 : Notifications et Alertes**
 
 #### **US-8.1 : Alerter les enseignants en cas d'élèves absents ou en retard**
 
@@ -242,10 +226,6 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
   - L'enseignant reçoit les alertes via une application dédiée ou par email.
 
 - **Priorité :** H (Haute)
-
-- **Définition of Done :**
-  - Les enseignants reçoivent les alertes rapidement et contiennent toutes les informations nécessaires.
-  - Les retards et absences sont enregistrés avec exactitude.
 
 - **Dépendances :** US-1.2 (Reconnaissance des visages des étudiants pour l'identification)
 
@@ -263,10 +243,6 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
 - **Priorité :** M (Moyenne)
 
-- **Définition of Done :**
-  - Les étudiants reçoivent les notifications après un seuil défini d'absences.
-  - Le nombre d'absences est calculé avec précision.
-
 - **Dépendances :** US-8.1 (Alerter les enseignants en cas d'élèves absents ou en retard)
 
 ---
@@ -283,13 +259,9 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
 - **Priorité :** M (Moyenne)
 
-- **Définition of Done :**
-  - Les enseignants reçoivent des rapports précis chaque semaine.
-  - Les informations contenues dans les rapports reflètent fidèlement les présences et absences de la semaine.
-
 - **Dépendances :** Aucune
 
-
+---
 ### **EPIC 10 : Gestion des Calendriers et des Horaires**
 
 #### **US-10.1 : Intégration avec le calendrier des cours**
