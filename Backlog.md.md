@@ -90,7 +90,6 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
    - **Description** : 
    - **Critères d'acceptation** : 
    - **Priorité** : (TH, H, M, F)
-   - **Définition of Done** : 
    - **Dépendances** : (si applicable)
 
 ### **EPIC 1 : Capture et Reconnaissance Faciale**
