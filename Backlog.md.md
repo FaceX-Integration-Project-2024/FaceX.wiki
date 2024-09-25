@@ -179,14 +179,14 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
 
 ### EPIC 3
-**US-3.1** : site web
+**US-3.1** : interface utilisateur via un site web 
    - **Description** : "En tant qu'enseignant, je souhaite pouvoir consulter les présences afin de vérifier une erreur de détection." Création d'une page web hébergée sur un serveur privé permettant de visualiser la présence des élèves. Dans un premier temps, affichage du prénom de l'élève en vert lorsqu'il est présent. Une API (GET) est nécessaire pour la récupération des informations dans la base de données.
    - **Critères d'acceptation** : Vérification de la vraisemblance des données avec la base de données
    - **Priorité** : H
 
    **TT-3.1** : création de la base de donnée
    
-   **US-3.2** : page historique des présences
+   **US-3.2** : page historique des présences pour visualiser la situation de l'étudiant
    - **Description** : "En tant qu'enseignant, je souhaite pouvoir consulter l'historique des présences d'un élève afin de me faire une idée de la régularité de l'étudiant." Création d'une page relatant la totalité des présences de l'étudiant. Une API (GET) est nécessaire pour récupérer les données de présence (ainsi que les dates) de l'étudiant.
    - **Critères d'acceptation** : lorsque l'on clique sur l'étudiant, nous sommes redirigés sur la page des présences de l'étudiant. Cette page doit contenir les données correctes de l'étudiant.
    - **Priorité** : M
@@ -194,17 +194,17 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
    **TT-3.2** :  Rendre l'actualisation du site automatique lorsqu'une personne passe devant la caméra, afin de rendre le site plus intuitif.
 
 ### EPIC 6 
-   **US-6.1** : Hachage des données
+   **US-6.1** : Hachage des données pour augmenter la confidentialité des données clients
    - **Description** : "En tant qu'étudiant, je souhaite que les données me concernant dans la base de données soient chiffrées afin de protéger mes données personnelles sensibles". Hachage des données sensibles dans la base de données (mot de passe).
    - **Critères d'acceptation** : visualisation des données hachés dans la db
    - **Priorité** : F
 
-   **US-6.2** : Accès restreint
+   **US-6.2** : Accès restreint pour les étudiants
    - **Description** : "En tant qu'enseignant, je souhaite que les élèves ne puissent pas accéder à certaines pages afin d'empêcher toutes sortes de fraudes." Rendre accessibles certaines pages en fonction du rôle de l'utilisateur, créer un statut utilisateur dans la base de données. Une API de login sera nécessaire à la réalisation de cette User Story.
    - **Critère d'acceptation** : accès restreint pour les étudiants. Un étudiant ne doit pas être capable de mofifier les présences
    - **Priorité** : M
 
-   **US-6.3** : Droit à l'oublie
+   **US-6.3** : Droit à l'oublie de l'utilisateur
    - **Description** : "En tant qu'utilisateur, je souhaite que les données me concernant soient effacées lorsque je n'utilise plus le site web afin de protéger mes données personnelles." Donner la possibilité à l'utilisateur de supprimer ses données personnelles dans la base de données. Une API DELETE sera nécessaire. Attention à tester cette fonctionnalité dans une base de données temporaire pour éviter une perte de données.
    - **Critère d'acceptation** : lorsque l'utilisateur souhaite effacer ses données, la DB est vidé de toutes données le concernant.
    - **Priorité** : F 
