@@ -288,3 +288,79 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
   - Les informations contenues dans les rapports reflètent fidèlement les présences et absences de la semaine.
 
 - **Dépendances :** Aucune
+
+
+### **EPIC 10 : Gestion des Calendriers et des Horaires**
+
+#### **US-10.1 : Intégration avec le calendrier des cours**
+- **Description** : En tant qu’administrateur, je veux que le système soit intégré au calendrier des cours de l’école afin de synchroniser automatiquement les horaires de début et de fin des cours avec le système de gestion des présences.
+
+- **Critères d'acceptation** :
+  1. Le système est intégré avec le calendrier des cours via une API ou un fichier d'import (par ex. CSV ou Google Calendar).
+  2. Les horaires de début et de fin des cours sont automatiquement importés et synchronisés.
+  3. Le système active les caméras en fonction des horaires définis pour chaque classe.
+  4. Les enseignants peuvent consulter les horaires synchronisés via l’interface.
+
+- **Priorité** : F
+
+#### **US-10.2 : Activation automatique des caméras à l’heure de début des cours**
+- **Description** : En tant qu’administrateur, je veux que les caméras soient automatiquement activées et désactivées en fonction de l’horaire des cours pour optimiser les ressources et automatiser la prise de présence.
+
+- **Critères d'acceptation** :
+  1. Les caméras se déclenchent automatiquement 5 minutes avant le début du cours.
+  2. Les caméras s'arrêtent automatiquement 10 minutes après la fin du cours.
+  3. Les enseignants peuvent manuellement activer ou désactiver les caméras via l’interface s’ils le souhaitent.
+  
+- **Priorité** : F
+
+#### **US-10.3 : Gestion des retards des élèves en fonction des horaires**
+- **Description** : En tant qu'enseignant, je veux que le système puisse détecter les retards des élèves en fonction des horaires de début de cours afin de consigner ces informations dans la feuille de présence.
+
+- **Critères d'acceptation** :
+  1. Les élèves arrivant après l'heure de début du cours sont marqués comme « en retard ».
+  2. Un seuil de tolérance pour les retards peut être défini par l’enseignant (par exemple 5 minutes).
+  3. Les informations sur les retards sont visibles dans la feuille de présence et dans les rapports de statistiques.
+  
+- **Priorité** : F
+
+#### **US-10.4 : Notifications automatiques pour les enseignants sur les présences**
+- **Description** : En tant qu’enseignant, je veux recevoir des notifications automatiques concernant les élèves absents ou en retard afin de suivre en temps réel la présence de mes élèves pendant les cours.
+
+- **Critères d'acceptation** :
+  1. Les notifications sont envoyées à l’enseignant à la fin de chaque cours, avec la liste des élèves présents, absents et en retard.
+  2. Les notifications peuvent être configurées pour être envoyées par email ou via l’interface web.
+  3. Les enseignants peuvent activer ou désactiver ces notifications dans les paramètres.
+
+- **Priorité** : F
+
+#### **US-10.5 : Mise à jour automatique de la feuille de présence quotidienne**
+- **Description** : En tant qu’enseignant, je veux que la feuille de présence quotidienne soit mise à jour automatiquement après chaque cours afin d’avoir un suivi précis et en temps réel des présences et des retards.
+
+- **Critères d'acceptation** :
+  1. La feuille de présence est mise à jour automatiquement à la fin de chaque cours.
+  2. Les données incluent les présences, absences et retards.
+  3. Les enseignants peuvent consulter la feuille de présence à tout moment via l’interface.
+  
+- **Priorité** : F
+
+
+#### **US-10.6 : Gestion des jours fériés et des annulations de cours**
+- **Description** : En tant qu’administrateur, je veux pouvoir gérer les jours fériés, vacances et annulations de cours dans le calendrier afin que les caméras ne se déclenchent pas lors de ces jours non ouvrés.
+
+- **Critères d'acceptation** :
+  1. Les jours fériés et vacances peuvent être ajoutés ou importés dans le système (via fichier ou manuel).
+  2. Les enseignants et administrateurs peuvent annuler des cours individuellement ou en série.
+  3. Les caméras et les services de gestion des présences ne se déclenchent pas pendant les jours non ouvrés.
+
+- **Priorité** : F
+
+
+#### **US-10.7 : Suivi des présences par plage horaire**
+- **Description** : En tant qu’administrateur, je veux pouvoir suivre les présences des élèves par plage horaire afin d’analyser la fréquentation des cours sur différentes périodes de la journée.
+
+- **Critères d'acceptation** :
+  1. Les rapports de présence incluent un filtrage par plage horaire (matin, après-midi, soir).
+  2. Les administrateurs peuvent générer des statistiques basées sur les présences par tranche horaire.
+  3. Les données peuvent être exportées pour analyse ultérieure.
+
+- **Priorité** : F
