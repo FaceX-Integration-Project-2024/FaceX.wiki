@@ -167,8 +167,6 @@ En tant qu'enseignant, je veux que la présence des étudiants soit enregistrée
 - **Priorité** : H  
 - **Dépendances** : Système de reconnaissance faciale fonctionnel.
 
----
-
 #### US-2.2 : Suivi des absences
 
 **Description** :  
@@ -181,8 +179,6 @@ En tant qu'enseignant, je veux avoir accès à un rapport des étudiants absents
 
 - **Priorité** : H  
 - **Dépendances** : Système d'identification des étudiants par reconnaissance faciale.
-
----
 
 #### US-2.3 : Suivi des retards
 
@@ -197,8 +193,6 @@ En tant qu'enseignant, je veux que les retards des étudiants soient enregistré
 - **Priorité** : M  
 - **Dépendances** : Système d'identification des étudiants par reconnaissance faciale.
 
----
-
 #### US-2.4 : Gestion des seuils d'absences et de retards
 
 **Description** :  
@@ -211,8 +205,6 @@ En tant qu'enseignant, je veux pouvoir définir des seuils d'absences et de reta
 
 - **Priorité** : M  
 - **Dépendances** : Système de suivi des absences et retards.
-
----
 
 #### US-2.5 : Mise à jour automatique de la feuille de présence quotidienne
 
@@ -242,8 +234,51 @@ En tant qu'enseignant, je veux que la feuille de présence quotidienne soit auto
    - **Priorité** : M
 
 **TT-3.2** :  Rendre l'actualisation du site automatique lorsqu'une personne passe devant la caméra, afin de rendre le site plus intuitif.
-
 ---
+### EPIC 4 : Gestion des Utilisateurs
+
+#### US-4.1 : Ajout, modification et suppression des profils étudiants
+
+**Description** :  
+En tant qu'administrateur, je veux pouvoir ajouter, modifier et supprimer les profils des étudiants, y compris leurs photos et informations personnelles, afin de maintenir à jour les données des utilisateurs.
+
+- **Critères d'acceptation** :
+  - L'administrateur peut ajouter un nouveau profil étudiant avec des informations personnelles (nom, prénom, date de naissance, etc.) et une photo.
+  - L'administrateur peut modifier les informations personnelles et la photo d'un étudiant existant.
+  - L'administrateur peut supprimer un profil étudiant.
+  - Un système de validation doit confirmer chaque ajout, modification ou suppression.
+  
+- **Priorité** : H  
+- **Dépendances** : Base de données des utilisateurs.
+
+#### US-4.2 : Gestion des rôles utilisateurs
+
+**Description** :  
+En tant qu'administrateur, je veux pouvoir gérer les rôles des utilisateurs (enseignants, administrateurs, étudiants) afin d'assurer que chaque utilisateur dispose des accès adaptés à ses fonctions.
+
+- **Critères d'acceptation** :
+  - L'administrateur peut assigner les rôles « enseignant », « administrateur » ou « étudiant » à un utilisateur.
+  - Les rôles déterminent les droits d'accès et les actions possibles dans le système.
+  - Un utilisateur ne peut avoir qu'un seul rôle à la fois, mais son rôle peut être modifié par l'administrateur.
+  
+- **Priorité** : TH  
+- **Dépendances** : Système d'authentification et gestion des droits.
+
+#### US-4.3 : Gestion des droits d'accès aux informations
+
+**Description** :  
+En tant qu'administrateur, je veux pouvoir définir et gérer les droits d'accès des utilisateurs aux informations du système, afin de garantir que seules les personnes autorisées puissent accéder aux données sensibles.
+
+- **Critères d'acceptation** :
+  - L'administrateur peut définir des règles de droits d'accès basées sur les rôles utilisateurs (enseignants, administrateurs, étudiants).
+  - Les enseignants ne peuvent voir que les informations pertinentes concernant les étudiants de leurs classes.
+  - Les étudiants ne peuvent accéder qu'à leurs propres informations personnelles et résultats.
+  - Les administrateurs ont un accès complet à toutes les données.
+  
+- **Priorité** : TH  
+- **Dépendances** : Gestion des rôles utilisateurs, système de protection des données.
+---
+
 ### **EPIC 5** **: Rapports et Statistiques**
 
 #### **US-5.1** : *Une page statistique.*
