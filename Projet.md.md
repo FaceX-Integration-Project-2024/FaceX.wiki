@@ -11,6 +11,11 @@ Ces difficultés rendent la gestion des présences fastidieuse et peu fiable.
 
 ---
 
+## Maquettes
+
+
+
+---
 ## Description du besoin
 Le besoin est de créer un système automatisé qui puisse :
 - **Capturer les présences** des étudiants de manière fiable et rapide, sans intervention manuelle répétée.
