@@ -234,6 +234,7 @@ En tant qu'enseignant, je veux que la feuille de présence quotidienne soit auto
    - **Priorité** : M
 
 **TT-3.2** :  Rendre l'actualisation du site automatique lorsqu'une personne passe devant la caméra, afin de rendre le site plus intuitif.
+
 ---
 ### EPIC 4 : Gestion des Utilisateurs
 
