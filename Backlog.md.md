@@ -151,6 +151,83 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
 - **Dépendances :** US-1.2 (Reconnaissance des visages des étudiants pour l'identification)
 ---
+
+### EPIC 2 : Gestion des Présences
+
+#### US-2.1 : Enregistrement automatique des présences
+
+**Description** :  
+En tant qu'enseignant, je veux que la présence des étudiants soit enregistrée automatiquement dès qu'ils sont identifiés par le système de reconnaissance faciale, afin de simplifier le suivi des présences en classe.
+
+- **Critères d'acceptation** :
+  - Lorsqu'un étudiant est identifié par le système de reconnaissance faciale, sa présence est automatiquement enregistrée.
+  - L'heure d'arrivée est notée avec précision.
+  - En cas d'échec de la reconnaissance faciale, une alerte est générée pour une intervention manuelle.
+
+- **Priorité** : H  
+- **Dépendances** : Système de reconnaissance faciale fonctionnel.
+
+---
+
+#### US-2.2 : Suivi des absences
+
+**Description** :  
+En tant qu'enseignant, je veux avoir accès à un rapport des étudiants absents pour chaque séance, afin de pouvoir suivre ceux qui ne se présentent pas en classe.
+
+- **Critères d'acceptation** :
+  - Une absence est automatiquement enregistrée si un étudiant n'est pas identifié par le système pendant la session.
+  - Un rapport quotidien des absences est généré et accessible.
+  - Les enseignants peuvent marquer manuellement un étudiant comme absent, en cas d'erreur du système.
+
+- **Priorité** : H  
+- **Dépendances** : Système d'identification des étudiants par reconnaissance faciale.
+
+---
+
+#### US-2.3 : Suivi des retards
+
+**Description** :  
+En tant qu'enseignant, je veux que les retards des étudiants soient enregistrés automatiquement dès qu'un étudiant arrive après l'heure de début, afin de pouvoir suivre les retards avec précision.
+
+- **Critères d'acceptation** :
+  - Un retard est enregistré automatiquement si un étudiant est identifié après une heure prédéfinie de début de la classe.
+  - Le nombre de minutes de retard est indiqué.
+  - Un seuil de tolérance de retard peut être défini par l'enseignant.
+
+- **Priorité** : M  
+- **Dépendances** : Système d'identification des étudiants par reconnaissance faciale.
+
+---
+
+#### US-2.4 : Gestion des seuils d'absences et de retards
+
+**Description** :  
+En tant qu'enseignant, je veux pouvoir définir des seuils d'absences et de retards pour chaque étudiant, afin d'être alerté lorsqu'un étudiant dépasse ces limites.
+
+- **Critères d'acceptation** :
+  - L'enseignant peut définir un nombre maximum d'absences et de retards acceptables.
+  - Lorsqu'un étudiant dépasse le seuil défini, une alerte est envoyée à l'enseignant.
+  - Un rapport des dépassements est généré automatiquement et peut être consulté par l'enseignant.
+
+- **Priorité** : M  
+- **Dépendances** : Système de suivi des absences et retards.
+
+---
+
+#### US-2.5 : Mise à jour automatique de la feuille de présence quotidienne
+
+**Description** :  
+En tant qu'enseignant, je veux que la feuille de présence quotidienne soit automatiquement mise à jour après chaque session, afin de garder un enregistrement précis et à jour.
+
+- **Critères d'acceptation** :
+  - La feuille de présence est mise à jour en temps réel à chaque nouvelle identification d'étudiant.
+  - L'enseignant peut consulter la feuille de présence de chaque jour, avec les étudiants présents, absents, et en retard.
+  - La feuille de présence peut être exportée sous différents formats (PDF, Excel, etc.).
+
+- **Priorité** : TH  
+- **Dépendances** : Système d'enregistrement des présences.
+
+---
 ### EPIC 3
 **US-3.1** : interface utilisateur via un site web 
    - **Description** : "En tant qu'enseignant, je souhaite pouvoir consulter les présences afin de vérifier une erreur de détection." Création d'une page web hébergée sur un serveur privé permettant de visualiser la présence des élèves. Dans un premier temps, affichage du prénom de l'élève en vert lorsqu'il est présent. Une API (GET) est nécessaire pour la récupération des informations dans la base de données.
