@@ -280,6 +280,58 @@ En tant que prof, je voudrait avoir accès à une page statistique sur l'onglet 
 - **Priorité :** M (Moyenne)
 
 - **Dépendances :** Aucune
+---
+### **EPIC 9 : Optimisation des Performances**
+
+#### **US-9.1** : *Amélioration de la vitesse de traitement de la reconnaissance faciale*
+
+- **Description :**  
+En tant que développeur, je voudrait améliorer la vitesse de l'algorithme de reconnaissance faciale afin de réduire le temps entre la capture de l'image et l'identification de l'étudiant. Affin de rendre se traitement instantané.
+
+- **Critères d'acceptation :**
+  - Une détection instantané sur le flux vidéo le nom de la personnes.
+
+- **Priorité :** F (Faible)
+
+- **Dépendances :** Un algorithme de reconnaissance faciale lent
+
+#### **US-9.2** : *Réduction de la latence entre la capture des images et l'enregistrement des présences*
+
+- **Description :**  
+En tant qu'enseignant, je veux que l'enregistrement des présences se fasse en temps réel, sans décalage perceptible, afin d'assurer une mise à jour instantanée des présences après la reconnaissance faciale. Le programme ne doit pas attendre la fin du flux vidéo affin de commencer la reconnaissance faciale
+
+- **Critères d'acceptation :**
+  - La latence entre la capture de l'image et l'enregistrement des présences ne doit pas dépasser 5 secondes.
+
+- **Priorité :** F (Faible)
+
+- **Dépendances :** 9.1 Amélioration de la vitesse de traitement de la reconnaissance faciale et un mvp complet de toutes les fonctionnalité des présence effectué
+
+#### **US-9.3** : *Optimisation pour des configurations matérielles limitées*
+
+- **Description :**  
+En tant qu'Haute Ecole Ephec, je veux que l'application soit optimisée pour fonctionner efficacement sur des configurations matérielles limitées (comme un Raspberry Pi) afin de garantir la viabilité du projet sur des appareils à faible puissance et de donc réduire les coups d'installation dans chaque classe.
+
+- **Critères d'acceptation :**
+  - L'application doit fonction de manière stable (en dessous des 70% d'utilisation du CPU) sur un Raspberry pi
+
+- **Priorité :** F (Faible)
+
+- **Dépendances :** V1 du projet fini 
+
+#### **US-9.4** : *Instalation du projet sur les serveurs ephec*
+
+- **Description :**  
+En tant qu'Haute Ecole Ephec, je veux que chaque classe soit équipé d'une caméra donc le flux vidéo est transmis par un LAN privé au serveur de l'EPHEC qui traite le tout et met à jours la base de donnée de présences 
+
+- **Critères d'acceptation :**
+  - Le LAN utilisé pour transférer le flux vidéo doit être prive et sécurité.
+  - Il doit y avoir une caméra connecté dans chaque classe.
+  - Le programme doit être optimisé affin de ne pas surcharger les serveurs.
+
+- **Priorité :** F (Faible)
+
+- **Dépendances :** V1 du projet fini
 
 ---
 ### **EPIC 10 : Gestion des Calendriers et des Horaires**
