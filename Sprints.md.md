@@ -46,7 +46,7 @@
    - Pouvoir former des duo (ou plus) entre les élèves présents, de manière aléatoire et qui retient les groupes précédent afin d'avoir toujours des groupes différents. (Par exemple une roue) 
    - Pouvoir prendre les présences en auditoire. 
 
-
+- **Planning Meeting 1: Brice**
 Fin du sprint : 3 octobre
 
 ---------------------------------------------------
