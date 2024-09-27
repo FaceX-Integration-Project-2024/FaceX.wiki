@@ -47,6 +47,20 @@
    - Pouvoir prendre les présences en auditoire. 
 
 - **Planning Meeting 1: Brice**
+   - Objectif : pour lundi 30/09/24 lors du weekly scrum (voir github project)
+      - Review Backlog + Modification 
+      - Maquette
+      - Mise à jour wiki Client + Définition projet (besoins)
+      - DoD
+      - Wiki Technologie + Ressources 
+      - Documentation Machine learning
+      - Squelette frontend + Wiki Review
+      - Linter + Wiki Linter
+      - Documentation Solid JS
+      - Supabase + DB Prise en main 
+   - Objectif de fin de sprint : Pouvoir reconnaitre un visage à partir d'une image donnée. (Very Low MVP)
+   - Définition des technologies
+
 Fin du sprint : 3 octobre
 
 ---------------------------------------------------
