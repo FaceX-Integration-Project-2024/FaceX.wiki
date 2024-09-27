@@ -36,9 +36,9 @@
   - **Objectifs à faire avant la séance**:
     - Trouver un client (ou quelqu'un d'extérieur qui joue ce rôle)
     - Bien définir le projet (+Epic)
-    - Mettre en place les outils (tâches, code, temps)  :white_check_mark: 
+    - Mettre en place les outils (tâches, code, temps)  
     - wiki/github project : backlog (début avec US les plus prioritaires, cf. cours de gestion de projet)
-    - Définir les outils et la façon de travailler en équipe :white_check_mark: 
+    - Définir les outils et la façon de travailler en équipe 
     - Se renseigner et commencer à avancer
 
 - **Réunion client : Brice** : 26/09/24 
