@@ -98,60 +98,58 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
 #### **US-1.1 : Capturer les images des étudiants via des caméras**
 
-- **Description :**  
-  En tant qu'école, nous devons avoir des caméras aux entrées des salles de classe pour capturer automatiquement les images des étudiants lorsqu'ils entrent, afin de faciliter la gestion des présences.
+- **Description :**  En tant qu'école, je souhaite installer des caméras aux entrées des salles de classe pour capturer automatiquement les images des étudiants lorsqu'ils entrent, afin de faciliter la gestion des présences.
 
 - **Critères d'acceptation :**
-  - Les caméras doivent capturer des images claires des visages des étudiants à leur arrivée.
-  - Les images doivent être comparées avec la liste des étudiants inscrits.
-  - Les caméras doivent fonctionner pendant les horaires de cours.
+   - Les caméras capturent des images nettes et claires des visages des étudiants à leur arrivée.
+   - Les images sont envoyées au système de reconnaissance faciale pour identification.
+   - Les caméras fonctionnent de manière stable pendant les horaires de cours.
 
 - **Priorité :** TH (Très Haute)
 
 - **Dépendances :** Aucune
 
-#### **US-1.2 : Reconnaissance des visages des étudiants pour l'identification**
 
-- **Description :**  
-  En tant qu'école, nous avons besoin d'une technologie de reconnaissance faciale pour identifier automatiquement les étudiants à partir des images capturées, afin de gérer efficacement les présences.
+#### **US-1.2 : Reconnaissance multiple des visages des étudiants à l'entrée**
+
+- Description : En tant qu'école, je souhaite que la caméra positionnée à l'entrée de la salle puisse reconnaître simultanément plusieurs visages afin d'enregistrer efficacement les présences, même en cas d'arrivée groupée des étudiants.
+
+- Critères d'acceptation :
+        - L'algorithme de reconnaissance faciale est capable de détecter et d'identifier simultanément jusqu'à 10 visages dans un champ de vision.
+        - Les étudiants reconnus sont marqués présents automatiquement dans la base de données.
+        - En cas de détection de visage non identifié, le système envoie une notification à l'administrateur pour intervention manuelle.
+
+- Priorité : M
+
+- Dépendances : US-1.1 (Capture des images des étudiants à l'entrée de la salle via des caméras).
+
+#### **US-1.3 : Reconnaissance des visages en temps réel**
+
+- **Description :** En tant qu'enseignant, je souhaite que le système de reconnaissance faciale puisse analyser les visages en temps réel à l'entrée de la salle, afin que la présence des étudiants soit enregistrée immédiatement à leur arrivée sans délai notable.
 
 - **Critères d'acceptation :**
-  - L'algorithme doit identifier les étudiants avec un taux de réussite de 95% minimum.
-  - Les étudiants reconnus doivent être marqués présents automatiquement.
-  - Si un étudiant n'est pas reconnu, une notification d'erreur doit être envoyée aux responsables de la classe.
+   - L'analyse et l'enregistrement de la présence de chaque étudiant sont effectués en moins de 5 secondes après leur passage devant la caméra.
+   - Les étudiants marqués comme présents reçoivent une notification instantanée confirmant leur enregistrement.
+   - L'enseignant peut vérifier en temps réel sur l'interface les étudiants marqués présents lors de leur entrée.
 
-- **Priorité :** TH (Très Haute)
+- **Priorité :** TH
 
 - **Dépendances :** US-1.1 (Capturer les images des étudiants via des caméras)
 
 
-#### **US-1.3 : Améliorer la reconnaissance faciale dans diverses conditions d'éclairage**
+#### **US-1.4 : Prendre en compte l’environnement (lumière, angles) pour la reconnaissance faciale**
 
-- **Description :**  
-  En tant qu'enseignant, je veux que la reconnaissance faciale fonctionne correctement dans toutes les conditions d'éclairage, afin que les présences soient enregistrées avec précision, même si la luminosité change.
+- **Description :**  En tant qu'enseignant, je veux que la reconnaissance faciale fonctionne correctement, quelles que soient les conditions de lumière et d'angle de prise de vue, afin de garantir une identification précise.
 
 - **Critères d'acceptation :**
-  - Les caméras doivent capturer des images nettes des étudiants, quelles que soient les conditions d'éclairage.
-  - La précision de la reconnaissance faciale doit rester supérieure à 95%, même en cas de variations de luminosité.
-  - Des tests doivent démontrer l'efficacité de la reconnaissance faciale dans diverses conditions d'éclairage.
+   - L'algorithme reste efficace même en cas de faible éclairage ou de variations de luminosité.
+   - Le taux de reconnaissance reste supérieur à 90%, même en conditions difficiles.
 
 - **Priorité :** H (Haute)
 
 - **Dépendances :** US-1.1 (Capturer les images des étudiants via des caméras)
 
-#### **US-1.4 : Permettre aux étudiants de vérifier leur présence enregistrée**
 
-- **Description :**  
-  En tant qu'étudiant, je souhaite pouvoir vérifier si ma présence a bien été enregistrée après être entré en classe, afin de m'assurer que je ne suis pas marqué comme absent par erreur.
-
-- **Critères d'acceptation :**
-  - L’étudiant doit pouvoir consulter son statut de présence sur une application ou un portail web après avoir été reconnu.
-  - Si l’étudiant n’est pas marqué présent, il doit avoir la possibilité de signaler une erreur.
-  - La consultation doit être possible immédiatement après la reconnaissance faciale.
-
-- **Priorité :** M (Moyenne)
-
-- **Dépendances :** US-1.2 (Reconnaissance des visages des étudiants pour l'identification)
 ---
 
 ### EPIC 2 : Gestion des Présences
@@ -166,8 +164,8 @@ En tant qu'enseignant, je veux que la présence des étudiants soit enregistrée
   - L'heure d'arrivée est notée avec précision.
   - En cas d'échec de la reconnaissance faciale, une alerte est générée pour une intervention manuelle.
 
-- **Priorité** : H  
-- **Dépendances** : Système de reconnaissance faciale fonctionnel.
+- **Priorité** : TH 
+- **Dépendances** : us 1.1
 
 #### US-2.2 : Suivi des absences
 
@@ -180,7 +178,7 @@ En tant qu'enseignant, je veux avoir accès à un rapport des étudiants absents
   - Les enseignants peuvent marquer manuellement un étudiant comme absent, en cas d'erreur du système.
 
 - **Priorité** : H  
-- **Dépendances** : Système d'identification des étudiants par reconnaissance faciale.
+- **Dépendances** : EPIC 1
 
 #### US-2.3 : Suivi des retards
 
@@ -193,7 +191,7 @@ En tant qu'enseignant, je veux que les retards des étudiants soient enregistré
   - Un seuil de tolérance de retard peut être défini par l'enseignant.
 
 - **Priorité** : M  
-- **Dépendances** : Système d'identification des étudiants par reconnaissance faciale.
+- **Dépendances** : EPIC 1
 
 #### US-2.4 : Gestion des seuils d'absences et de retards
 
@@ -221,18 +219,34 @@ En tant qu'enseignant, je veux que la feuille de présence quotidienne soit auto
 - **Priorité** : TH  
 - **Dépendances** : Système d'enregistrement des présences.
 
+**US-2.6 : Enregistrement manuel de la présence d'un étudiant**
+
+- Description : En tant qu'enseignant, je souhaite pouvoir enregistrer manuellement la présence ou l'absence d'un étudiant si le système de reconnaissance faciale n'a pas correctement détecté l'étudiant, afin d'assurer l'exactitude de la feuille de présence.
+
+- Critères d'acceptation :
+      - L'enseignant peut sélectionner un étudiant dans la liste et changer son statut de présence (présent, absent, retard) manuellement.
+      - Un commentaire peut être ajouté par l'enseignant pour justifier la modification manuelle.
+      - Les modifications manuelles sont enregistrées dans un journal pour permettre un audit ultérieur.
+
+- Priorité : Haute (H)
+- Dépendances : EPIC 3
+
 ---
 ### EPIC 3
-**US-3.1** : interface utilisateur via un site web 
+**US-3.1** : Création d'une interface Web pour consulter les présences
    - **Description** : "En tant qu'enseignant, je souhaite pouvoir consulter les présences afin de vérifier une erreur de détection." Création d'une page web hébergée sur un serveur privé permettant de visualiser la présence des élèves. Dans un premier temps, affichage du prénom de l'élève en vert lorsqu'il est présent. Une API (GET) est nécessaire pour la récupération des informations dans la base de données.
+
    - **Critères d'acceptation** : Vérification de la vraisemblance des données avec la base de données
+
    - **Priorité** : H
 
    **TT-3.1** : création de la base de donnée
    
-   **US-3.2** : page historique des présences pour visualiser la situation de l'étudiant
+   **US-3.2** : Visualisation des présences en temps réel
    - **Description** : "En tant qu'enseignant, je souhaite pouvoir consulter l'historique des présences d'un élève afin de me faire une idée de la régularité de l'étudiant." Création d'une page relatant la totalité des présences de l'étudiant. Une API (GET) est nécessaire pour récupérer les données de présence (ainsi que les dates) de l'étudiant.
+
    - **Critères d'acceptation** : lorsque l'on clique sur l'étudiant, nous sommes redirigés sur la page des présences de l'étudiant. Cette page doit contenir les données correctes de l'étudiant.
+
    - **Priorité** : M
 
 **TT-3.2** :  Rendre l'actualisation du site automatique lorsqu'une personne passe devant la caméra, afin de rendre le site plus intuitif.
@@ -290,7 +304,7 @@ En tant qu'administrateur, je veux pouvoir définir et gérer les droits d'accè
 En tant que prof, je voudrait avoir accès à une page statistique sur l'onglet de mon site. Sur cet onglet, je pourrait voir une liste des étudiants avec un bref résumé de leur présence à côte. En cliquant sur un étudiant j'aurais accès à des information plus précises sur sa présence en cours. Sur cette page, je trouverais aussi les boutons de téléchargent des rapports généré automatiquement pour soit tous les élèves, soit chaque élevé individuellement. L'ordre du tableau des étudiants peut être trier sur le nombre de présences (croisant/non croisant) ou le nom.
 
 - **Critères d'acceptation :**
-  - Une page sobre avec une tableau des étudiants et un bref résume global au desssu de la page (tableau de présences par séances + % moyen de présence) 
+  - Une page sobre avec une tableau des étudiants et un bref résume global au desssus de la page (tableau de présences par séances + % moyen de présence) 
   - Un tri peut être effectuer sur les étudiants
   - Des boutons d'importation sont présent pour récupérer les rapports des étudiants/classe
 
@@ -314,7 +328,7 @@ En tant que prof, je voudrait avoir accès à une page statistique sur l'onglet 
 - **Dépendances :** Une base de données avec les présences et la page du site des statistiques doit déjà être déjà effectuer 
 
 ---
-### EPIC 6 
+### EPIC 6 : Sécurité et Conformité GDPR
    **US-6.1** : Hachage des données pour augmenter la confidentialité des données clients
    - **Description** : "En tant qu'étudiant, je souhaite que les données me concernant dans la base de données soient chiffrées afin de protéger mes données personnelles sensibles". Hachage des données sensibles dans la base de données (mot de passe).
    - **Critères d'acceptation** : visualisation des données hachés dans la db
@@ -331,22 +345,45 @@ En tant que prof, je voudrait avoir accès à une page statistique sur l'onglet 
    - **Priorité** : F 
 
 ---
-### EPIC 7
+### EPIC 7 : Déploiement et Infrastructure
 
 **US-7.1** : Déploiement de l'application
-   - **Description** : "En tant que développeur, je souhaite déployer l'application sur un ordinateur monocarte ou un serveur Docker afin d'assurer un environnement stable et portable pour l'exécution de l'application." Certaines actions de maintenance sont nécessaires afin de faciliter la gestion et la mise à jour de l'infrastructure.
-   - **Critères d'acceptation** : visualisation du déploiement de l'application via Docker sur un Raspberry Pi ou un serveur local.
-   - **Priorité** : H
+- **Description** :  En tant que développeur, je souhaite déployer l'application via des méthodes Ci/CD
+
+- **Critères d'acceptation** : 
+   - L'application est conteneurisée avec Docker et fonctionne.
+   - Les services nécessaires (reconnaissance faciale, API, base de données) sont déployés de manière distincts.
+   - L'application est accessible via une URL ou une adresse IP.
+   - Tout es documenté.
+
+- **Priorité** : H
 
 **US-7.2** : Gestion de la base de données et des services associés.
-   - **Description** : “En tant que développeur, je souhaite gérer la base de données et les services associés afin de garantir la persistance et l’accessibilité des données.” Cela inclut la gestion des conteneurs, des services Web, du cache, et d’autres composants essentiels pour assurer une disponibilité continue et une performance optimale des données.
-   - **Critères d'acceptation** : La base de données et les services associés doivent être configurés, sécurisés, optimisés, documentés et accessibles via des API.
-   - **Priorité** : H
+- **Description** : “En tant que développeur, je souhaite gérer la base de données et les services associés afin de garantir la persistance et l’accessibilité des données.” Cela inclut la gestion des conteneurs, des services Web, du cache, et d’autres composants essentiels pour assurer une disponibilité continue et une performance optimale des données.
+
+- **Critères d'acceptation** : La base de données et les services associés doivent être configurés, sécurisés, optimisés, documentés et accessibles via des API.
+
+- **Priorité** : H
 
 **US-7.3** : Configuration des services de gestion des caméras.
-   - **Description** : “En tant que développeur, je souhaite configurer l’infrastructure pour prendre en charge des fonctionalités avancées afin de permettre une surveillance et une gestion efficaces des différents sites.” Cette infrastructure devra être capable d'acceuillir un système qui prend en charge plusieurs caméras et localisations dans le futur.
-   - **Critères d'acceptation** : La préparation de l'infrastructure doit permettre le déploiement futur de l'application sur un Raspberry Pi ou un serveur local via Docker, avec les conteneurs et services prêts à être utilisés.
-   - **Priorité** : M
+
+- **Description** : “En tant que développeur, je souhaite configurer l’infrastructure pour prendre en charge des fonctionnalités avancées afin de permettre une surveillance et une gestion efficaces des différents sites.” Cette infrastructure devra être capable d’accueillir un système qui prend en charge plusieurs caméras et localisations dans le futur.
+
+- **Critères d'acceptation** : La préparation de l'infrastructure doit permettre le déploiement futur de l'application sur un Raspberry Pi ou un serveur local via Docker, avec les conteneurs et services prêts à être utilisés.
+
+- **Priorité** : M
+
+**US-7.4 : Mise en place d'un pipeline CI/CD pour l'application**:
+
+- Description : En tant que développeur, je souhaite mettre en place un pipeline d'intégration et de déploiement continus (CI/CD) afin de faciliter les mises à jour de l'application et garantir une livraison rapide et fiable des nouvelles fonctionnalités.
+
+- Critères d'acceptation :
+   - Un pipeline CI/CD (par exemple, GitHub Actions, Jenkins) est configuré pour exécuter des tests, construire les images Docker et déployer l'application automatiquement.
+   - Les tests incluent des vérifications d'intégrité du code, des tests unitaires, et des tests d'intégration.
+   - Les mises à jour sont déployées sans interruption des services critiques (reconnaissance faciale, API, base de données).
+   - Le pipeline est documenté et les logs sont accessibles pour le suivi des déploiements.
+
+- Priorité : Haute (H)
 ---
 ### **EPIC 8 : Notifications et Alertes**
 
@@ -482,28 +519,8 @@ En tant qu'Haute Ecole Ephec, je veux que chaque classe soit équipé d'une cam�
   
 - **Priorité** : F
 
-#### **US-10.4 : Notifications automatiques pour les enseignants sur les présences**
-- **Description** : En tant qu’enseignant, je veux recevoir des notifications automatiques concernant les élèves absents ou en retard afin de suivre en temps réel la présence de mes élèves pendant les cours.
 
-- **Critères d'acceptation** :
-  1. Les notifications sont envoyées à l’enseignant à la fin de chaque cours, avec la liste des élèves présents, absents et en retard.
-  2. Les notifications peuvent être configurées pour être envoyées par email ou via l’interface web.
-  3. Les enseignants peuvent activer ou désactiver ces notifications dans les paramètres.
-
-- **Priorité** : F
-
-#### **US-10.5 : Mise à jour automatique de la feuille de présence quotidienne**
-- **Description** : En tant qu’enseignant, je veux que la feuille de présence quotidienne soit mise à jour automatiquement après chaque cours afin d’avoir un suivi précis et en temps réel des présences et des retards.
-
-- **Critères d'acceptation** :
-  1. La feuille de présence est mise à jour automatiquement à la fin de chaque cours.
-  2. Les données incluent les présences, absences et retards.
-  3. Les enseignants peuvent consulter la feuille de présence à tout moment via l’interface.
-  
-- **Priorité** : F
-
-
-#### **US-10.6 : Gestion des jours fériés et des annulations de cours**
+#### **US-10.4 : Gestion des jours fériés et des annulations de cours**
 - **Description** : En tant qu’administrateur, je veux pouvoir gérer les jours fériés, vacances et annulations de cours dans le calendrier afin que les caméras ne se déclenchent pas lors de ces jours non ouvrés.
 
 - **Critères d'acceptation** :
@@ -514,7 +531,7 @@ En tant qu'Haute Ecole Ephec, je veux que chaque classe soit équipé d'une cam�
 - **Priorité** : F
 
 
-#### **US-10.7 : Suivi des présences par plage horaire**
+#### **US-10.5 : Suivi des présences par plage horaire**
 - **Description** : En tant qu’administrateur, je veux pouvoir suivre les présences des élèves par plage horaire afin d’analyser la fréquentation des cours sur différentes périodes de la journée.
 
 - **Critères d'acceptation** :
