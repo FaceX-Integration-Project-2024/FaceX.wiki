@@ -19,7 +19,7 @@
 
 ### Sprint 1 : 
 
-- **Planning Meeting 0** : 23 septembre 2024
+- **Planning Meeting 0 : Brice** : 23 septembre 2024
   - Définition du projet
   - Technologies
   - EPICs US Définition
@@ -41,6 +41,10 @@
     - Définir les outils et la façon de travailler en équipe :white_check_mark: 
     - Se renseigner et commencer à avancer
 
+- **Réunion client : Brice** : 26/09/24 
+   - Pouvoir voir les noms des élèves et leurs photo (comme l'ancien système) dans le but de pouvoir nouer des contact et de permettre de mieux se connaitre. 
+   - Pouvoir former des duo (ou plus) entre les élèves présents, de manière aléatoire et qui retient les groupes précédent afin d'avoir toujours des groupes différents. (Par exemple une roue) 
+   - Pouvoir prendre les présences en auditoire. 
 
 
 Fin du sprint : 3 octobre
