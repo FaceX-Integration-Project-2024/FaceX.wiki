@@ -34,6 +34,7 @@ Le projet consiste à développer un système de **caméra de reconnaissance fac
 3. **Enregistrement des présences** dans un tableau de bord accessible par les enseignants et administrateurs.
 4. **Rapports de présences** avec options d’exportation pour une analyse plus poussée.
 5. **Gestion des utilisateurs** pour ajouter ou modifier les profils des étudiants dans le système.
+6. **Pouvoir créer des groupes d'élèves** toujours différent pour privilégier les rencontres.
 
 ---
 
