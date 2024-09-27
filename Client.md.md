@@ -8,15 +8,15 @@
 ### B. Description des utilisateurs cibles
 - **Utilisateurs principaux** :  
    - **Enseignants** : Ils auront accès à une interface permettant de :
-     - Consulter les présences des élèves en temps réel.
-     - Modifier manuellement les présences détectées automatiquement (ex. ajout d’une justification d’absence).
-     - Créer et gérer des groupes d'élèves (classes, sous-groupes pour des activités spécifiques).
-     - Générer et visualiser des rapports de présence et des statistiques.
+      - Consulter les présences des élèves en temps réel.
+      - Modifier manuellement les présences détectées automatiquement (ex. ajout d’une justification d’absence).
+      - Créer et gérer des groupes d'élèves (classes, sous-groupes pour des activités spécifiques).
+      - Générer et visualiser des rapports de présence et des statistiques.
 
-- **Administrateurs** :  
-   - Gérer les comptes utilisateurs (création, suppression, gestion des rôles).
-   - Configurer et ajuster les paramètres du système (paramètres de reconnaissance, gestion des horaires, etc.).
-   - Accéder aux données globales de l'établissement et superviser le bon fonctionnement de l’application.
+   - **Administrateurs** :  
+      - Gérer les comptes utilisateurs (création, suppression, gestion des rôles).
+      - Configurer et ajuster les paramètres du système (paramètres de reconnaissance, gestion des horaires, etc.).
+      - Accéder aux données globales de l'établissement et superviser le bon fonctionnement de l’application.
 
 ### C. Liste des réunions
 1. [Notes de réunion du sprint 1 : Réunion client](https://github.com/IchikyOtsu/Projet-Reco-Faciale/wiki/Sprints.md#sprint-1-)
