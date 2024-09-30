@@ -13,6 +13,8 @@ Ces difficultés rendent la gestion des présences fastidieuse et peu fiable.
 
 ## Maquettes
 
+![image](https://github.com/user-attachments/assets/21e6a477-be61-45d1-b56d-d4ac43dd5add)
+![image](https://github.com/user-attachments/assets/12ba9d48-78d1-4ea1-9eac-fba2195f4850)
 
 
 ---
