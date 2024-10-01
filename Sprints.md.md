@@ -61,6 +61,23 @@
    - Objectif de fin de sprint : Pouvoir reconnaitre un visage à partir d'une image donnée. (Very Low MVP)
    - Définition des technologies
 
+- **Daily Scrum Meeting (Loan)** : 30/09/24
+   - Objectif : pour jeudi 03/10/24 avoir commencé à travailler et montrer qu’on est organisé + faire des recherches (voir github project)
+      - Backlogs : US décrite avec description et tag
+         - une fois passé dans ready => tag sprint
+      - Personne qui s’assigne l’US doit assurer une date de start et end => comme ça 100% complet
+         - car plusieurs US qui se ressemblent
+      - La roadmap : se complète grâce à l’échéance entrée préalablement
+      - A partir de maintenant on repart sur les bonnes pratiques => si pas respecter, groupe pas content
+      - Partie client wiki : correct pour l’instant, à voir avec le client en guise de review
+
+      - Lancement des US :
+         - créer la DB
+         - trouver une structure de travail afin d’organiser le travail au mieux en relation avec le Backlogeur
+         - implémentation CI/CD
+         - début du développement de la reconnaissance faciale, machine Learning sur la reconnaissance de deux images
+         - site web
+
 Fin du sprint : 3 octobre
 
 ---------------------------------------------------
