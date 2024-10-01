@@ -75,7 +75,7 @@
          - créer la DB
          - trouver une structure de travail afin d’organiser le travail au mieux en relation avec le Backlogeur
          - implémentation CI/CD
-         - début du développement de la reconnaissance faciale, machine Learning sur la reconnaissance de deux images
+         - début du développement de la reconnaissance faciale, machine Learning sur la reconnaissance entre deux images
          - site web
 
 Fin du sprint : 3 octobre
