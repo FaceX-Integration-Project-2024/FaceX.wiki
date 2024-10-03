@@ -78,6 +78,26 @@
          - début du développement de la reconnaissance faciale, machine Learning sur la reconnaissance entre deux images
          - site web
 
+- **Daily Scrum Meeting (gaetan):** 02/10/2024
+  - Objectif : Pour la fin du sprint 1, avec un reconnaissance faciale améliorer, une base de données déployée, un début de site web, une maquette peaufiner après l’avis du client 
+  - Déjà fait
+    - On à 2 traitement image qui marche (brice marche bien mais photos) (maxime marche de pas tres loin, 1m)
+    - On à aussi le figma
+    - Le github et supaBase de groupa à été créer
+
+  - À faire :
+    - Alo (peaufiner maquette (bouton download)) + excel (2024-intégration-présences-situation)
+    - Maxime/brice : structure de workflow dans github (améliorer traitemement image) (rajouter sur github)
+    - Gaetan : connecter base de donnéer avec python + fonction, Remplir Excel (gaetan) + changer algo reconaisance facial de brice pour faire vidéo
+    - PL : base de données + fonction
+    - Loan + PL : premiere visuel du site (harcodé ou avec base de donnée)
+    - Loan + gaetan : excel (G01_Intégration-2024_Resume-activites_Retrospective)
+
+Tout le monde valo samedis ;)
+
+
+
+
 Fin du sprint : 3 octobre
 
 ---------------------------------------------------
