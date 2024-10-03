@@ -96,6 +96,14 @@
 Tout le monde valo samedis ;)
 
 
+- **Sprint Review (gaetan)** : 
+  - Avis du client : Nous avons pu voir le client et lui présenter nos objectif pour la fin du sprint 1. Elle en à profiter pour voir la maquette et aussi nous proposer certaine de ces idées :
+    - La roulette sert à sélectioner un étudiant au hasard, la création de groupe se fait par tableau 
+    - La prof veut pouvoir cliquer sur les images de élees pour dire présent, pas présent
+  - Commentaires sur la démo : pas de démo
+
+
+
 
 
 Fin du sprint : 3 octobre
