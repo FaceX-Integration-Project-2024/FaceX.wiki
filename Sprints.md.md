@@ -86,7 +86,7 @@
     - Le github et supaBase de groupa à été créer
 
   - À faire :
-    - Alo (peaufiner maquette (bouton download)) + excel (2024-intégration-présences-situation)
+    - Alo (peaufiner maquette (bouton download,..) et créer les autres pages (connection/profile(vue étudiant/prof))) + excel (2024-intégration-présences-situation)
     - Maxime/brice : structure de workflow dans github (améliorer traitemement image) (rajouter sur github)
     - Gaetan : connecter base de donnéer avec python + fonction, Remplir Excel (gaetan) + changer algo reconaisance facial de brice pour faire vidéo
     - PL : base de données + fonction
