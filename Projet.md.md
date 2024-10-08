@@ -13,8 +13,9 @@ Ces difficultés rendent la gestion des présences fastidieuse et peu fiable.
 
 ## Maquettes
 
-![image](https://github.com/user-attachments/assets/21e6a477-be61-45d1-b56d-d4ac43dd5add)
-![image](https://github.com/user-attachments/assets/12ba9d48-78d1-4ea1-9eac-fba2195f4850)
+![image](https://github.com/user-attachments/assets/66df67bc-1e5f-4f34-8b2b-d5f6d60130b7)
+![image](https://github.com/user-attachments/assets/ee68b1a2-a5b9-48c4-8562-804ca8364022)
+![image](https://github.com/user-attachments/assets/6183602d-a5bd-4025-94e1-bdb01ea4f75f)
 
 
 ---
