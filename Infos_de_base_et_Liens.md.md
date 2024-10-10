@@ -1,7 +1,7 @@
 # 0. Infos de base et Liens
 
 ### A. Membres du groupe
-- **Nom du projet** : Reconnaissance faciale pour la gestion des présences
+- **Nom du projet** : FaceX - Attendance System
 - **Membres** :
   - DELCROIX Brice
   - ISTAS Loan
