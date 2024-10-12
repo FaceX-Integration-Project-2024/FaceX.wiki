@@ -93,21 +93,37 @@
     - Loan + PL : premiere visuel du site (harcodé ou avec base de donnée)
     - Loan + gaetan : excel (G01_Intégration-2024_Resume-activites_Retrospective)
 
-Tout le monde valo samedis ;)
 
-
-- **Sprint Review (gaetan)** : 
+- **Daily Scrum / Réunion client (gaetan)** : 03/10/24
   - Avis du client : Nous avons pu voir le client et lui présenter nos objectif pour la fin du sprint 1. Elle en à profiter pour voir la maquette et aussi nous proposer certaine de ces idées :
     - La roulette sert à sélectioner un étudiant au hasard, la création de groupe se fait par tableau 
     - La prof veut pouvoir cliquer sur les images de élees pour dire présent, pas présent
   - Commentaires sur la démo : pas de démo
 
+- **Sprint Review S1 (Brice)** : 10/10/24
+   - Le client est satisfait de l'avancée du projet, il a simplement ajouter qu'il faudrait pas oublier les images sur la page principale avec les élèves.
+   - Nous avons présenter une v1 qui sais identifier plus ou moins efficacement un ou plusieurs visages dans une base de donnée temporaire et les affiches en console et sur le retour caméra. On a présenter une maquette et le squelette frontend. 
+
+- **Sprint Rétrospective S1 (Brice)** : 10/10/24
+   - Le travail de tout le monde était assez équivalent en terme d'heure et de travail fourni. Le contentement du groupe est général, nous sommes en bonne voie pour la suite. 
+   - Point à améliorer : Utiliser clockify plus systématiquement et bien commiter petit à petit, bonnes pratiques à prendre.
 
 
 
 
-Fin du sprint : 3 octobre
 
+Fin du sprint : 10 octobre 2024
+
+### Sprint 2 : 
+- **Planning Meeting S2 (Brice)** : 10/10/24
+   - Objectifs : 
+      - Atteindre un MVP qui permettrais d'utiliser la base de donnée mise en place, la reconnaissance faciale seraient déployer dans un raspberry pi 4 et on aurait un frontend ou on pourrait voir les élèves présents et détectés. 
+   - Répartition des taches pour le prochain daily scrum. 
+      - Création de l'interface web pour consulter les présences. 
+      - TT Test du code python sur raspberry (déploiement) 
+      - Lier la DB et le code. 
+
+Fin du sprint : 25 octobre 2024
 ---------------------------------------------------
 ### Sprint démo : 
 - **Planning Meeting (Responsable : Nom)** :
