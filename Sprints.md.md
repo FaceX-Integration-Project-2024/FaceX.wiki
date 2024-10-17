@@ -123,6 +123,21 @@ Fin du sprint : 10 octobre 2024
       - TT Test du code python sur raspberry (déploiement) 
       - Lier la DB et le code. 
 
+- **Daily Scrum Meeting (Aloïs)** : 17/10/24
+   - Objectif : pour jeudi 24/10/24 terminer les us commencées au début du sprint 2
+      - Frontend: navbar, login et carte étudiant terminée
+      - Configuration du raspberry et CI/CD terminé
+      - Envoie des infos dans la db + réflection en cours
+
+      - Lancement des US :
+         - Faire le css du site
+         - Créer l'interface et la gestion des rôles
+         - Récupérer les images de la caméras et envoyer les infos dans la DB
+         - Review les us terminées
+         - Mettre à jour develop et main
+         - Enregistrement automatique des présences
+
+
 Fin du sprint : 25 octobre 2024
 ---------------------------------------------------
 ### Sprint démo : 
