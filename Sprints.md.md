@@ -161,3 +161,44 @@ Fin du sprint : 25 octobre 2024
 - **Sprint Retrospective (Responsable : Nom)** :
   - Vélocité prévue vs réelle :
   - Points à améliorer :
+
+
+
+### Sprint 3
+
+
+- **Sprint Review (gaetan)** : 24/10/2024
+
+
+  - Ce que nous avons remarqué :
+    - Ajouter la section "présents" sur la page web (afficher tout le monde présent).
+    - Enregistrer les retards dans la base de données.
+    - Afficher des compteurs de personnes présentes.
+  - Retour des professeurs :
+    - Proposition d'effectuer un test agile dans une classe réelle.
+    - Utiliser une roue pour répartir les étudiants.
+    - Créer des variables pour que les professeurs définissent combien de temps après le début d’un cours un élève peut être considéré comme en retard.
+    - Ajouter un petit écran LCD pour confirmer la présence des étudiants devant la caméra.
+    - Tester avec des profils variés (femmes, personnes âgées, personnes de couleur, etc.).
+
+
+- **Rétrospective (gaetan)** : 24/10/2024
+
+
+  - Vélocité totale : 65 points (sur une estimation de 40).
+  - GitHub fonctionne bien.
+  - Clockify est apprécié pour le suivi du temps.
+  - Nous oublions parfois de mettre à jour GitHub Project.
+  - Niveau de travail : tout le monde est satisfait du rythme, ni trop ni trop peu.
+
+
+- **Sprint Planning Meeting (gaetan)** : 24/10/2024
+
+
+  - Gaetan : Clarifier le code en créant des classes pour Supabase, organiser les fonctions et les nommer correctement.
+  - Brice : Continuer le développement du hash. Gestion des retards via la caméra (envoi des informations à la DB en cas de retard).
+  - Aloïs : Ajouter un écran LCD pour afficher la confirmation de présence lorsqu'un étudiant est détecté.
+  - PL : Implémenter la gestion des retards et permettre aux professeurs de voir uniquement leurs cours du jour et de la veille.
+  - Loan : Développer la roue de répartition des groupes.
+  - Gaetan : Gérer les erreurs avec Python lorsque le visage d'un étudiant n'est pas reconnu.
+  - Maxime : Finaliser la page de suivi pour les étudiants, ajout de leur point de vue sur le système de tracking.
