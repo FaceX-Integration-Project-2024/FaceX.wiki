@@ -190,9 +190,24 @@ Fin du sprint : 25 octobre 2024
 
 
 - **Sprint Review ()** : 14/11/2024
+      
 
 - **Rétrospective ()** : 14/11/2024
+   - perte de rythme de travail → autres projets
+   - vélocité de 24
+   - amélioration pour le sprint 4
+   - faire les tests et sécurisation de la base de données
+   - le GitHub projet n'a pas été bien respecté → à améliorer
 
+## Améliorations pour le Sprint 4
+- Faire les tests et la sécurisation de la base de données
+
+## Suivi GitHub
+- Le GitHub du projet n'a pas été bien respecté → à améliorer
+
+---
+
+Cette mise en forme convient pour un wiki GitHub et reste fidèle à votre contenu original.
 
 FIN du sprint 14/11/24
 
