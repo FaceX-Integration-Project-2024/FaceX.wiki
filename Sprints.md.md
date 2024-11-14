@@ -192,7 +192,7 @@ Fin du sprint : 25 octobre 2024
 - **Sprint Review ()** : 14/11/2024
       
 
-- **Rétrospective ()** : 14/11/2024
+- **Rétrospective (Maxime)** : 14/11/2024
    - perte de rythme de travail → autres projets
    - vélocité de 24
    - amélioration pour le sprint 4
@@ -203,6 +203,15 @@ Fin du sprint : 25 octobre 2024
 FIN du sprint 14/11/24
 
 ### Sprint 4 
+
+- **Sprint Planning Meeting (Maxime)** 14/11/2024
+
+  - Maxime : CSS, suivi des étudiants
+  - Aloïs: Gestion des groupes
+  - Loan : La roulette
+  - PL : Gestion des erreurs avec affichage des messages d'alerte, ajout de la variable de retard par cours dans la base de données, page professeur
+  - Brice : Tests Python
+  - Gaetan : Gestion de la fonction de retards, fonctions SQL, tests Python
 
 ### Sprint 5 
 ---------------------------------------------------
