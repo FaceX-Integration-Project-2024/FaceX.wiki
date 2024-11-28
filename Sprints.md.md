@@ -216,6 +216,15 @@ Prévu : 30 vélocité
   - Gaetan : Gestion de la fonction de retards, fonctions SQL, tests Python
 
 ### Sprint 5 
+
+- **Sprint Planning Meeting (Maxime)** 28/11/2024
+
+   - Loan --> création roulette
+   - Aloïs --> création de groupe
+   - Gaetan --> finir les tests unitaires python
+   - Brice --> modifier le mode de capture python
+   - Maxime --> tracking_stat_student_view
+   - PL --> affichage des absences et retards, vue prof
 ---------------------------------------------------
 ### Sprint démo : 
 - **Planning Meeting (Responsable : Nom)** :
