@@ -206,6 +206,8 @@ FIN du sprint 14/11/24
 
 - **Sprint Planning Meeting (Maxime)** 14/11/2024
 
+Prévu : 30 vélocité
+
   - Maxime : CSS, suivi des étudiants
   - Aloïs: Gestion des groupes
   - Loan : La roulette
