@@ -215,6 +215,18 @@ Prévu : 30 vélocité
   - Brice : Tests Python
   - Gaetan : Gestion de la fonction de retards, fonctions SQL, tests Python
 
+- **Daily Scrum Meeting (Responsable : Pierre-Louis)** :
+  - Outils utilisés : 
+  - Méthodes de communication :
+
+- **Sprint Review (Responsable : Pierre-Louis)** :
+  - Avis du client :
+  - Commentaires sur la démo :
+
+- **Sprint Retrospective (Responsable : Pierre-Louis)** :
+  - Vélocité prévue vs réelle :
+  - Points à améliorer :
+
 ### Sprint 5 
 
 - **Sprint Planning Meeting (Maxime)** 28/11/2024
