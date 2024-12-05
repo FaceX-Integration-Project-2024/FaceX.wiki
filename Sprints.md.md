@@ -215,17 +215,24 @@ Prévu : 30 vélocité
   - Brice : Tests Python
   - Gaetan : Gestion de la fonction de retards, fonctions SQL, tests Python
 
-- **Daily Scrum Meeting (Responsable : Pierre-Louis)** :
-  - Outils utilisés : 
-  - Méthodes de communication :
+- **Daily Scrum Meeting (Responsable : Pierre-Louis)** :  
+  - **Outils utilisés** : Jira pour le suivi des User Stories et des tâches, Slack pour les échanges rapides, et Google Meet pour les réunions à distance.  
+  - **Méthodes de communication** : Communication asynchrone via Slack pour les questions urgentes et synchronisation quotidienne via Google Meet pour évaluer le progrès des tâches assignées.  
 
-- **Sprint Review (Responsable : Pierre-Louis)** :
-  - Avis du client :
-  - Commentaires sur la démo :
+- **Sprint Review (Responsable : Pierre-Louis)** :  
+  - **Avis du client** : Le client a apprécié les ajouts fonctionnels, notamment :  
+    - Les absences non manuelles pour la vue étudiant.  
+    - La fonction de tri pour simplifier la recherche d'un étudiant.  
+    - L’ajout des heures pour les blocs de cours côté professeur.  
+  - **Commentaires sur la démo** : Le client a mentionné l’importance d’ajouter un état de type "Je ne sais pas" (JSP) pour mieux refléter certaines situations.  
 
-- **Sprint Retrospective (Responsable : Pierre-Louis)** :
-  - Vélocité prévue vs réelle :
-  - Points à améliorer :
+- **Sprint Retrospective (Responsable : Pierre-Louis)** :  
+  - **Vélocité prévue vs réelle** : La vélocité réelle était de **21 points**, ce qui est nettement inférieur à la vélocité prévue de **30 points**.  
+  - **Points à améliorer** :  
+    - Le rythme a été négatif, probablement dû à une charge de travail générale élevée.  
+    - Ajouter une réunion hebdomadaire le lundi pour un meilleur suivi de l'avancement des tâches.  
+    - S'assurer que toutes les descriptions des User Stories (US) sont complètes avant le début du sprint.  
+
 
 ### Sprint 5 
 
