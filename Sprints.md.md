@@ -214,10 +214,6 @@ FIN du sprint 14/11/24
        - Brice : Tests Python
        - Gaetan : Gestion de la fonction de retards, fonctions SQL, tests Python
 
-- **Daily Scrum Meeting (Responsable : Pierre-Louis)** :  
-  - **Outils utilisés** : Jira pour le suivi des User Stories et des tâches, Slack pour les échanges rapides, et Google Meet pour les réunions à distance.  
-  - **Méthodes de communication** : Communication asynchrone via Slack pour les questions urgentes et synchronisation quotidienne via Google Meet pour évaluer le progrès des tâches assignées.  
-
 - **Sprint Review (Responsable : Pierre-Louis)** :  
   - **Avis du client** : Le client a apprécié les ajouts fonctionnels, notamment :  
     - Les absences non manuelles pour la vue étudiant.  
