@@ -32,14 +32,10 @@ Toutes les ressources explorées, utilisées du projet.
 
 ## Autres ressources GitHub
 
-- **Code pour la gestion des dernières étapes d’un projet**  
-  Exemple d’implémentation et d’approche d’un projet.  
-  [Voir le notebook](https://github.com/masmith131/projet4/blob/main/Last.ipynb)
-
 - **Exemple d’application Solid UI**  
   Ressource pour construire des interfaces utilisateur modernes et interactives.  
   [Découvrir Solid UI](https://www.solid-ui.com/)
 
-- **Pipeline de reconnaissance faciale moderne**  
-  Aperçu des étapes clés pour une reconnaissance faciale efficace.  
-  [Voir la présentation](https://gist.github.com/aquelito/8596717)
+- **Lignes de commandes principales Github**  
+  Montre une cheatsheet de lignes de commandes en github. 
+  [Voir la cheatsheet](https://gist.github.com/aquelito/8596717)
