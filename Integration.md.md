@@ -22,6 +22,10 @@ Une maîtrise des bases de Python était indispensable (Développement 2). De pl
 Gérer un projet d’une telle envergure ainsi qu’un groupe de cette taille a requis des compétences solides en gestion de projet.  
 *(Références : Gestion de projet et Gestion de projet avancée)*
 
-- **Compétence 5 : Droit et Responsabilité Sociétale des Entreprises (RSE)**  
+- **Compétence 5 : Électronique**  
+Nous avons utilisé un Raspberry Pi et implémenté des fonctionnalités nécessitant des compétences en électricité et en électronique.  
+*(Références : Cours d'Électricité, d'Électronique, et Projet transversal)*
+
+- **Compétence 6 : Droit et Responsabilité Sociétale des Entreprises (RSE)**  
 Notre projet a également intégré des aspects juridiques et des notions de RSE.  
 *(Références : Cours de Droit, Déontologie et RSE)*
