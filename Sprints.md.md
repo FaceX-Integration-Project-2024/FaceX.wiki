@@ -205,15 +205,14 @@ FIN du sprint 14/11/24
 ### Sprint 4 
 
 - **Sprint Planning Meeting (Maxime)** 14/11/2024
+   - Prévu : 30 vélocité
 
-Prévu : 30 vélocité
-
-  - Maxime : CSS, suivi des étudiants
-  - Aloïs: Gestion des groupes
-  - Loan : La roulette
-  - PL : Gestion des erreurs avec affichage des messages d'alerte, ajout de la variable de retard par cours dans la base de données, page professeur
-  - Brice : Tests Python
-  - Gaetan : Gestion de la fonction de retards, fonctions SQL, tests Python
+       - Maxime : CSS, suivi des étudiants
+       - Aloïs: Gestion des groupes
+       - Loan : La roulette
+       - PL : Gestion des erreurs avec affichage des messages d'alerte, ajout de la variable de retard par cours dans la base de données, page professeur
+       - Brice : Tests Python
+       - Gaetan : Gestion de la fonction de retards, fonctions SQL, tests Python
 
 - **Daily Scrum Meeting (Responsable : Pierre-Louis)** :  
   - **Outils utilisés** : Jira pour le suivi des User Stories et des tâches, Slack pour les échanges rapides, et Google Meet pour les réunions à distance.  
