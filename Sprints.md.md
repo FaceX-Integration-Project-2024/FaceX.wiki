@@ -241,6 +241,14 @@ FIN du sprint 14/11/24
    - Brice --> modifier le mode de capture python
    - Maxime --> tracking_stat_student_view
    - PL --> affichage des absences et retards, vue prof
+
+- **Sprint Review (Responsable : Loan)** 12/12/2024 
+  - **Avis du client** : Le client a apprécié les ajouts fonctionnels, notamment :  
+    - l'ajout des groupes
+    - l'ajout de la roulette
+  - **Commentaires sur la démo** : Le client nous à rappelé l'importance d'ajouter les filles de BAC1 dans la base de données, il s'attendait a voir un peu plus que ce qui a été présenté.
+
+
 ---------------------------------------------------
 ### Sprint démo : 
 - **Planning Meeting (Responsable : Nom)** :
