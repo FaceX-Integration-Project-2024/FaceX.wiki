@@ -190,6 +190,8 @@ Fin du sprint : 25 octobre 2024
 
 
 - **Sprint Review ()** : 14/11/2024
+   - Présence d'un schéma d'architecture pour mieux illustrer le projet.
+   - Pour une utilisation à grande échelle, un serveur pour exécuter le code Python et des caméras IP seront nécessaires.
       
 
 - **Rétrospective (Maxime)** : 14/11/2024
