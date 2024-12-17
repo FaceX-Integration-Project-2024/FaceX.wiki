@@ -125,16 +125,17 @@ Le projet réalisable avec un Raspberry Pi comme serveur et une seule caméra co
 
 #### **US-1.3 : Reconnaissance des visages en temps réel**
 
-- **Description :** En tant qu'enseignant, je souhaite que le système de reconnaissance faciale puisse analyser les visages en temps réel à l'entrée de la salle, afin que la présence des étudiants soit enregistrée immédiatement à leur arrivée sans délai notable.
+- **Description :**  
+En tant qu'enseignant, je souhaite que le système de reconnaissance faciale identifie les étudiants en temps réel lorsqu'ils passent devant la caméra à l'entrée de la salle, afin que leur présence soit enregistrée automatiquement et sans délai notable.
 
 - **Critères d'acceptation :**
-   - L'analyse et l'enregistrement de la présence de chaque étudiant sont effectués en moins de 5 secondes après leur passage devant la caméra.
-   - Les étudiants marqués comme présents reçoivent une notification instantanée confirmant leur enregistrement.
-   - L'enseignant peut vérifier en temps réel sur l'interface les étudiants marqués présents lors de leur entrée.
+   1. Le système reconnaît un étudiant et enregistre sa présence en moins de 5 secondes après son passage devant la caméra.  
+   2. L'enseignant peut visualiser immédiatement sur une interface les étudiants identifiés comme présents au fur et à mesure de leur arrivée.  
+   3. Si un étudiant n'est pas reconnu, le système affiche un statut indiquant "non identifié" pour que l'enseignant puisse intervenir.  
+   4. Le système gère les cas de passage simultané de plusieurs étudiants sans retard significatif (moins de 5 secondes par étudiant).  
+   5. La reconnaissance fonctionne dans des conditions d'éclairage normales pour une salle de classe standard.  
 
-- **Priorité :** TH
-
-- **Dépendances :** US-1.1 (Capturer les images des étudiants via des caméras)
+- **Priorité :** TH (Très Haute)
 
 
 #### **US-1.4 : Prendre en compte l’environnement (lumière, angles) pour la reconnaissance faciale**
