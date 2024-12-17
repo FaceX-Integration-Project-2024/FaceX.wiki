@@ -158,12 +158,13 @@ En tant qu'enseignant, je souhaite que le système de reconnaissance faciale ide
 #### US-2.1 : Enregistrement automatique des présences
 
 **Description** :  
-En tant qu'enseignant, je veux que la présence des étudiants soit enregistrée automatiquement dès qu'ils sont identifiés par le système de reconnaissance faciale, afin de simplifier le suivi des présences en classe.
+En tant qu'enseignant, je veux que la présence des étudiants dans mon local soit enregistrée automatiquement dès qu'ils sont identifiés par le système de reconnaissance faciale, afin de simplifier le suivi des présences en classe.
 
 - **Critères d'acceptation** :
   - Lorsqu'un étudiant est identifié par le système de reconnaissance faciale, sa présence est automatiquement enregistrée.
   - L'heure d'arrivée est notée avec précision.
-  - En cas d'échec de la reconnaissance faciale, une alerte est générée pour une intervention manuelle.
+  - La caméra ne peux que mettre présent aux élèves du cours qui se déroule dans la classe ou se trouve la caméra
+  - La caméra doit donc de manière autonome détecter si le cours dans sa classe à changer affin d'avoir la bonne liste des étudiants qu'il doit valider.
 
 - **Priorité** : TH 
 - **Dépendances** : us 1.1
