@@ -130,3 +130,28 @@ Le projet FaceX répond particulièrement à l'**Objectif de Développement Dura
 
 - **Éducation numérique et modernisation :**
   - En introduisant des technologies modernes comme la reconnaissance faciale, FaceX contribue à moderniser l’éducation, rendant l’école plus attractive et adaptée aux exigences du XXIᵉ siècle.
+
+
+## **Comment le projet FaceX s'inscrit dans l'économie circulaire ?**
+
+Le projet **FaceX** est cohérent avec plusieurs des **"R" de l'économie circulaire** présentés dans l’échelle de Lansink. Voici comment le projet répond spécifiquement à trois boucles principales de l'économie circulaire :  
+
+### **1. **Réduire** (Reduce)**
+- **Optimisation du temps** :  
+  L’automatisation réduit les **ressources humaines nécessaires** pour la gestion des présences, ce qui permet une meilleure allocation des efforts vers des tâches pédagogiques plus importantes.
+
+### **2. Réutiliser (Reuse)**
+- **Réutilisation des données existantes** :  
+  FaceX exploite des données biométriques (photos) et les **réutilise intelligemment** pour faciliter la reconnaissance des élèves. Plutôt que de créer des systèmes manuels redondants, les informations existantes sont intégrées dans une **base de données réutilisable**.
+
+- **Systèmes matériels partagés** :  
+  Les caméras et infrastructures nécessaires pour le projet peuvent être **réutilisées** pour d'autres applications au sein de l'établissement (sécurité, contrôle d’accès), évitant ainsi une surconsommation de matériel.
+
+### **3. Recycler (Recycle)**
+- **Valorisation des équipements obsolètes** :  
+  Le projet FaceX peut encourager l’utilisation de **matériels existants** (comme des caméras ou des ordinateurs) avant de considérer l’achat de nouveaux équipements. Les ressources technologiques vieillissantes peuvent être **remises à niveau** pour intégrer les fonctionnalités nécessaires.
+
+- **Réintégration des données dans le processus éducatif** :  
+  Les rapports et données collectées (présences, statistiques) ne sont pas seulement utilisés pour la gestion des absences, mais peuvent être **recyclés** pour d’autres finalités comme l’**analyse de l’assiduité**, la détection des tendances ou l’amélioration des pratiques pédagogiques.
+
+
