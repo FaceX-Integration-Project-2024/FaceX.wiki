@@ -1,39 +1,66 @@
 # Comprendre les besoins de la/les cibles
 ## Carte d’identité d’entreprise 
 Contribution : Igor Biver, Victoria Pirlot, Luka Vincent, Maxence Thielgen, Alix Vanbrabant et Elise Mengal      
-1.	Identité visuelle : 
+1. Identité visuelle : 
+
         - Nom de l’entreprise : Face-X
+
         - Charte graphique : 
-        - Logo 
+
+        - Logo : 
+![image](https://github.com/user-attachments/assets/ce0173f1-5f29-4a06-a32e-0009b5fb29e6)
+
+
  
 
-2.	Identité verbale : 
+2. Identité verbale : 
+
         - Slogan: Simplifying attendance, Empowering education
+
         - Ton et style de communication : 
 
-3.	Vision, mission et valeurs : 
+
+3 Vision, mission et valeurs : 
+
         - Vision : prendre plus facilement les présences et faciliter la vie des professeures, aspect social + créer des liens sociaux 
+
         - Mission : aider les professeurs à prendre les présences plus rapidement
+
         - Valeurs : socialisation, organisation (développer) 
 
-4.	Offre et promesse : 
+
+4. Offre et promesse : 
+
         - Produits et services : une caméra permettant de prendre les présences grâce à la reconnaissance faciale. 
+
         - Options d’abonnement flexibles 
+
         - Positionnement : 
-        - Une solution pratique et rapide pour les professeurs 
+
+           - Une solution pratique et rapide pour les professeurs 
+
         - Promesse : une gestion plus optimale des présences 
 
-5.	Cibles et marché : 
+
+5. Cibles et marché : 
+
         - Segments de clientèle : élèves des écoles de l’université et haute école 
 
-6.	Histoire : 
+6. Histoire : 
+
         - Date de création : 23 septembre 2024 
+
         - Origine et inspiration : Recherche au début un défi technique, des idées qui sont venus et une envie de travailler là-dedans.
 
-7.	Engagement et Impact : 
+
+7. Engagement et Impact : 
+
         - Engagement sociaux ou environnementaux : le matériel informatique possède une certaine empreinte écologique mais qu’au long terme ça n’impacte pas énormément
+
         - Contribue à réduire le taux d’absent et augmenter le taux de présence + de sociabilité entre les élèves
+
         - Impact client : plus de stress car si on est absent les professeurs le savent et peut avoir des répercussions sur nos notes. 
+
 
 
 
