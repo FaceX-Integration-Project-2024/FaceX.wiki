@@ -28,7 +28,7 @@
 - **12. DevOps - CI/CD - Outils**
   - [DevOps - CI/CD - Outils](DevOps_CICD.md)
 - **13. GDPR**
-  - [GDPR](GDPR.md)
+  - [RGPD](https://github.com/FaceX-Integration-Project-2024/FaceX/wiki/RGPD.md)
 - **14. RSE**
   - [RSE](RSE.md)
 - **15. À mettre en avant**
