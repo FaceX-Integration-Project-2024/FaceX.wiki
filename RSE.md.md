@@ -93,6 +93,64 @@
 ## Carte d'empathie
 
 
+**Contributeurs :**  
+Alix Vanbrabant, Igor Biver, Victoria Pirlot, Luka Vincent, Elise Mengal, Maxence Thieltgen
+
+
+### **1. Objectifs : Que pense et ressent la personne ?**
+- Peur de donner son image (inconfortable).
+- Crainte de défaillance du système (ex. : erreurs de reconnaissance).
+- Utile pour empêcher les inconnus d'entrer à l'école.
+- Jugé peu utile pour les présences, mais bénéfique pour la sécurité.
+- Perception comme une atteinte à la liberté et à la vie privée.
+- Perçu comme une facilité pour les professeurs.
+
+### **2. Ce qu’elle voit :**
+- Obligation pour les élèves de se déplacer pour être reconnus.
+- Un gain de temps pour la prise de présences.
+- Possibilité de créer des groupes plus facilement, favorisant la socialisation.
+- Une entrave à la vie privée des élèves.
+- Potentiel risque de bouchons à l'entrée, provoquant des retards en cours.
+
+### **3. Ce qu’elle fait :**
+- Juge le projet comme "pas forcément utile".
+- Reconnaît son utilité pour la sécurité, mais moins pour les présences.
+- Encourage les élèves à venir en cours (inscrits dans la base de données).
+- Bénéfique pour lutter contre l’absentéisme.
+- Permet aux professeurs de gagner du temps (plus besoin d'écrire manuellement les présences).
+
+### **4. Ce qu’elle entend :**
+*(Pas d'informations détaillées dans l'extrait.)*
+
+
+### **5. Problèmes et aspirations :**
+#### **Problèmes :**
+- Système perçu comme intrusif.
+- Crainte de bugs (ex. : être noté absent alors qu'on est présent).
+- Intrusion dans la vie privée des élèves.
+- Réserve à l'idée d'avoir son visage enregistré.
+
+#### **Aspirations :**
+- Faciliter la vie des enseignants.
+- Augmenter le taux de réussite et de présence des élèves.
+- Encourager la création de liens entre les élèves.
+- Motiver davantage les étudiants à venir en cours.
+
+
+
+**Résumé :**  
+La carte d'empathie met en lumière des perceptions contrastées entre l'utilité perçue pour les professeurs et la sécurité, et les craintes liées à l'intrusion dans la vie privée des élèves.
+
+
+
+
+
+
+
+
+
+
+
 # Démarche RSE 
 
 ## **Lien entre le projet FaceX et les Objectifs de Développement Durable (ODD)**
