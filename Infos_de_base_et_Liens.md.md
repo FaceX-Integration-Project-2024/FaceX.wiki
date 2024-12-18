@@ -7,7 +7,7 @@
   - ISTAS Loan
   - DELCORTE Maxime
   - CHARLIER Alois
-  - CARBONELLE Gaëtan
+  - CARBONNELLE Gaëtan
   - LEFÈVRE Pierre-Louis
 
 
