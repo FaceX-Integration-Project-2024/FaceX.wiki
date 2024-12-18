@@ -1,4 +1,41 @@
 # Comprendre les besoins de la/les cibles
+## Carte d’identité d’entreprise 
+Contribution : Igor Biver, Victoria Pirlot, Luka Vincent, Maxence Thielgen, Alix Vanbrabant et Elise Mengal      
+1.	Identité visuelle : 
+        - Nom de l’entreprise : Face-X
+        - Charte graphique : 
+        - Logo 
+ 
+
+2.	Identité verbale : 
+        - Slogan: Simplifying attendance, Empowering education
+        - Ton et style de communication : 
+
+3.	Vision, mission et valeurs : 
+        - Vision : prendre plus facilement les présences et faciliter la vie des professeures, aspect social + créer des liens sociaux 
+        - Mission : aider les professeurs à prendre les présences plus rapidement
+        - Valeurs : socialisation, organisation (développer) 
+
+4.	Offre et promesse : 
+        - Produits et services : une caméra permettant de prendre les présences grâce à la reconnaissance faciale. 
+        - Options d’abonnement flexibles 
+        - Positionnement : 
+        - Une solution pratique et rapide pour les professeurs 
+        - Promesse : une gestion plus optimale des présences 
+
+5.	Cibles et marché : 
+        - Segments de clientèle : élèves des écoles de l’université et haute école 
+
+6.	Histoire : 
+        - Date de création : 23 septembre 2024 
+        - Origine et inspiration : Recherche au début un défi technique, des idées qui sont venus et une envie de travailler là-dedans.
+
+7.	Engagement et Impact : 
+        - Engagement sociaux ou environnementaux : le matériel informatique possède une certaine empreinte écologique mais qu’au long terme ça n’impacte pas énormément
+        - Contribue à réduire le taux d’absent et augmenter le taux de présence + de sociabilité entre les élèves
+        - Impact client : plus de stress car si on est absent les professeurs le savent et peut avoir des répercussions sur nos notes. 
+
+
 
 ## Profils Ciblés
 
@@ -95,7 +132,7 @@
 
 **Contributeurs :**  
 Alix Vanbrabant, Igor Biver, Victoria Pirlot, Luka Vincent, Elise Mengal, Maxence Thieltgen
-
+Première année en Marketing.
 
 ### **1. Objectifs : Que pense et ressent la personne ?**
 - Peur de donner son image (inconfortable).
@@ -113,14 +150,15 @@ Alix Vanbrabant, Igor Biver, Victoria Pirlot, Luka Vincent, Elise Mengal, Maxenc
 - Potentiel risque de bouchons à l'entrée, provoquant des retards en cours.
 
 ### **3. Ce qu’elle fait :**
+Pourrait créer des bouchons en arrivant à l’école donc perdre du temps pour arriver en cours et donc pas le temps de voir le programme. 
+
+### **4. Ce qu’elle entend :**
 - Juge le projet comme "pas forcément utile".
 - Reconnaît son utilité pour la sécurité, mais moins pour les présences.
 - Encourage les élèves à venir en cours (inscrits dans la base de données).
 - Bénéfique pour lutter contre l’absentéisme.
 - Permet aux professeurs de gagner du temps (plus besoin d'écrire manuellement les présences).
 
-### **4. Ce qu’elle entend :**
-*(Pas d'informations détaillées dans l'extrait.)*
 
 
 ### **5. Problèmes et aspirations :**
@@ -135,14 +173,6 @@ Alix Vanbrabant, Igor Biver, Victoria Pirlot, Luka Vincent, Elise Mengal, Maxenc
 - Augmenter le taux de réussite et de présence des élèves.
 - Encourager la création de liens entre les élèves.
 - Motiver davantage les étudiants à venir en cours.
-
-
-
-**Résumé :**  
-La carte d'empathie met en lumière des perceptions contrastées entre l'utilité perçue pour les professeurs et la sécurité, et les craintes liées à l'intrusion dans la vie privée des élèves.
-
-
-
 
 
 
