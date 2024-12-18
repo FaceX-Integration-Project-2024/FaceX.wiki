@@ -1,14 +1,5 @@
 # 10. Sécurité
 
-### Analyse des risques
-Décrire les risques de sécurité identifiés et les contre-mesures mises en place.
-
-### Résultats des analyses
-- Résultat des tests de sécurité avec des outils adaptés.
-
-
-***
-
 
 La sécurité de notre site web repose sur plusieurs mécanismes robustes pour garantir la confidentialité, l’intégrité et la disponibilité des données.
 
