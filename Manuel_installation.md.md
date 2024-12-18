@@ -51,7 +51,7 @@ L’utilisation d’un environnement virtuel permet de :
 
 3. **Installer les dépendances**  
 
-4 **Lancer le programme** 
+4. **Lancer le programme** 
 
 
 
