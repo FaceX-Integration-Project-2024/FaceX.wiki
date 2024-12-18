@@ -197,3 +197,53 @@ Le projet **FaceX** est cohérent avec plusieurs des **"R" de l'économie circul
 - Le projet intègre dès sa conception une **conformité stricte au RGPD** pour garantir la protection des données biométriques et personnelles des élèves.  
 - FaceX respecte le **droit à l’oubli** et permet une suppression transparente et sécurisée des données.
 
+## **Actions Green-IT dans le projet FaceX**
+
+1. **Traitement des données en local** :  
+   - Les données capturées par les caméras sont **traitées directement en local** (edge computing). Cela réduit les **flux de données** entre les appareils et les serveurs, minimisant ainsi la consommation d’énergie liée aux transmissions.
+
+2. **Suppression immédiate des données (rétention minimale)** :  
+   - Les **données des caméras ne sont pas sauvegardées après traitement**. Cela garantit un cycle de vie court pour les informations, réduisant la consommation d’espace serveur et d’énergie liée au stockage.
+
+3. **Optimisation des ressources numériques** :  
+   - Compression des fichiers (images et scripts) pour réduire leur poids et le temps de chargement.
+   - Utilisation de techniques comme le **lazy loading** pour limiter les ressources chargées inutilement.
+
+4. **Hébergement écoresponsable** :  
+   - Choix d’un fournisseur d’hébergement "vert" utilisant des énergies renouvelables et des serveurs optimisés pour réduire l’impact environnemental.
+
+
+## **Intégration de la logique de l’accessibilité numérique dans le projet FaceX**
+
+### **1. Navigation au clavier (Tabulation)**
+- **Fonctionnalité existante :** Le site permet une navigation fluide à l’aide de la **touche Tab**.  
+- **Impact :** Les utilisateurs ayant des limitations motrices peuvent naviguer dans l’interface sans utiliser de souris.
+
+
+### **2. Labels pour la synthèse vocale (Lecteurs d’écran)**
+- **Fonctionnalité existante :** Tous les champs de formulaire et boutons incluent des **labels descriptifs** pour permettre aux lecteurs d’écran (ex : NVDA, VoiceOver) de vocaliser correctement le contenu.  
+- **Impact :** Les utilisateurs aveugles ou malvoyants peuvent comprendre et interagir avec les fonctionnalités du site.
+
+
+### **3. Couleurs accessibles et informations textuelles**
+- **Fonctionnalité existante :** Les statuts sont toujours accompagnés de mots-clés comme **"absent"** (rouge) et **"présent"** (vert), assurant une **redondance textuelle** pour les utilisateurs daltoniens.  
+- **Amélioration :** Vérification des contrastes de couleurs avec un outil comme **WCAG Color Contrast Checker** pour s’assurer qu’ils respectent un rapport de contraste minimum de **4.5:1**.
+
+
+### **4. Design minimaliste pour les personnes atteintes de TDA/H**
+- **Fonctionnalité existante :** L’interface est **sobre**, avec un fond **noir sur blanc**, sans animations ni éléments perturbateurs.  
+- **Impact :** Cela améliore la concentration et facilite l’usage pour les personnes ayant des troubles de l’attention (TDA/H).
+
+### **5. Taille et zoom des textes adaptatifs**
+- **Critère ajouté :** L’interface permet aux utilisateurs d’**augmenter ou réduire la taille du texte** grâce au zoom du navigateur (jusqu’à **200%**) sans perte de lisibilité ou de fonctionnalité.  
+- **Impact :** Cela améliore l’expérience des personnes ayant une vision réduite.
+
+### **6. Compatibilité avec les technologies d’assistance**
+- **Critère ajouté :** Le site est conçu pour être **compatible** avec des technologies d’assistance courantes telles que :  
+   - Lecteurs d’écran (NVDA, JAWS, VoiceOver).  
+   - Claviers alternatifs ou logiciels de commande vocale.  
+- **Impact :** Cela garantit que le projet est utilisable par des personnes ayant divers handicaps moteurs ou sensoriels.
+
+### **7. Structure logique et hiérarchie des contenus (Balises sémantiques)**
+- **Critère ajouté :** Le projet utilise des **balises HTML sémantiques** (ex : `<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`) pour structurer l’interface. Les titres suivent une hiérarchie claire avec `<h1>`, `<h2>`, etc.  
+- **Impact :** Cela permet aux lecteurs d’écran et aux utilisateurs d’assistants numériques de naviguer efficacement dans la page.
