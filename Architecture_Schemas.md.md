@@ -1,7 +1,7 @@
 # 8. Architecture / Schémas
 
 ### A. Schémas de fonctionnement
-![image](https://github.com/user-attachments/assets/ec630961-8792-4705-9e7f-5927e4ea084d)
+![image](https://github.com/user-attachments/assets/db0232ce-28e5-4966-b038-622bd31e9223)
 
 ### B. Conception de la DB
 ![image](https://github.com/user-attachments/assets/feedb3c7-9712-46b6-aff3-5691a8a4855e)
