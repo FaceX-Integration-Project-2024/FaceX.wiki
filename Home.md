@@ -16,7 +16,7 @@ Bienvenue dans le Wiki du projet de reconnaissance faciale pour la gestion des p
 11. [Sécurité](Securite.md)
 12. [Hébergement - Déploiement](Hebergement_Deployment.md)
 13. [DevOps - CI/CD - Outils](DevOps_CICD.md)
-14. [GDPR](GDPR.md)
+14. [GDPR](https://github.com/FaceX-Integration-Project-2024/FaceX/wiki/RGPD.md)
 15. [RSE](RSE.md)
 16. [À mettre en avant](A_mettre_en_avant.md)
 17. [Manuel d'installation](Manuel_installation.md)
