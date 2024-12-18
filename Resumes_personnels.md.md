@@ -14,3 +14,9 @@ J'ai réellement pu découvrir, lors de ce projet, l'utilisation de modules tier
 Au cours de ce projet, j’ai apporté une contribution significative en me concentrant sur la mise en place d’un système de reconnaissance faciale performant. En tant que Scrum Master, j’ai veillé à la bonne gestion du projet, en assurant une coordination efficace entre les membres de l’équipe et le respect des délais. Mon implication dans les revues de code régulières m’a permis de garantir la qualité et la robustesse des livrables, tout en favorisant un esprit collaboratif.
 
 Ce projet m’a également permis de renforcer mes compétences en gestion d’équipe et en organisation, tout en explorant des technologies avancées. Grâce à notre méthodologie agile et à une communication constante, nous avons pu mener à bien une expérience enrichissante et proche des exigences du monde professionnel.
+
+## Delcorte Maxime 
+
+Dans le cadre de ce projet, j’ai fait preuve de polyvalence. J’ai commencé avec Python et terminé par le développement web. Toutes les étapes du projet étaient intéressantes, et j’ai acquis énormément de connaissances.
+Je me suis principalement occupé de la partie student_view du projet, et cela s’est globalement bien passé.
+L’ambiance du groupe était agréable et productive, avec tous les ingrédients nécessaires pour un bon travail d’équipe.
