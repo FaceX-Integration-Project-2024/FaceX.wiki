@@ -11,3 +11,6 @@ J'ai réellement pu découvrir, lors de ce projet, l'utilisation de modules tier
 
 ## Brice Delcroix 
 
+Au cours de ce projet, j’ai apporté une contribution significative en me concentrant sur la mise en place d’un système de reconnaissance faciale performant. En tant que Scrum Master, j’ai veillé à la bonne gestion du projet, en assurant une coordination efficace entre les membres de l’équipe et le respect des délais. Mon implication dans les revues de code régulières m’a permis de garantir la qualité et la robustesse des livrables, tout en favorisant un esprit collaboratif.
+
+Ce projet m’a également permis de renforcer mes compétences en gestion d’équipe et en organisation, tout en explorant des technologies avancées. Grâce à notre méthodologie agile et à une communication constante, nous avons pu mener à bien une expérience enrichissante et proche des exigences du monde professionnel.
