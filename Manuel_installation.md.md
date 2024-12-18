@@ -82,27 +82,48 @@ Remplacez `<votre_url_supabase>` et `<votre_clé_supabase>` par les valeurs four
 
 ---
 
-### 3. **Installer les dépendances**
+### 3. **Installer Node.js et PNPM**
 
-#### a) Installer Node.js et PNPM
-
-- Si Node.js n'est pas encore installé, téléchargez-le [ici](https://nodejs.org/).
-- Installez PNPM en éxécutant la commande suivante dans le terminal :
-
+#### Windows
+1. Téléchargez et installez [Node.js](https://nodejs.org/) (choisissez la version LTS).
+2. Ouvrez PowerShell ou une invite de commande en tant qu'administrateur.
+3. Installez PNPM avec la commande suivante : 
 ```bash
 npm install -g pnpm
 ```
+#### Linux
+1. Installez Volta ou un autre gestionnaire de paquet Linux :
+```
+curl https://get.volta.sh/ | bash
+```
+2. Installez Node.js via Volta : 
+```
+volta install node
+```
+3. Installez PNPM via Volta : 
+```
+volta install pnpm
+```
+#### macOS
+1. Installez Node.js avec [Homebrew](https://brew.sh/) :
+```
+brew install node
+```
+2. Installez PNPM avec la commande suivante :
+```
+npm install -g pnpm
+```
 
-#### b) Installer les dépendances du projet
-
-Naviguez à la racine du projet cloné et exécutez la commande suivante :
-
+### 4. **Installer les dépendances du projet**
+1. Naviguez à la racine du projet cloné :
+```bash
+cd FaceX
+```
+2. Installez les dépendances avec PNPM :
+Cette commande installera toutes les dépendances listées dans le fichier `package.json`.
 ```bash
 pnpm install
 ```
-
-Cette commande installera toutes les dépendances listées dans le fichier `package.json`.
-
 ---
 
 ### 4. **Lancer le programme**
