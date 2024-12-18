@@ -41,3 +41,18 @@
 L’utilisation d’un environnement virtuel permet de :  
 - Éviter de surcharger la racine de votre ordinateur avec les dépendances du projet.  
 - Réduire les risques de conflits entre les bibliothèques utilisées par différents projets.  
+
+
+## Guide d'installation de la partie web
+
+1. **Cloner le projet**
+
+2. **Créer le fichier .env** 
+
+3. **Installer les dépendances**  
+
+4 **Lancer le programme** 
+
+
+
+
