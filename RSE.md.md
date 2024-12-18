@@ -96,7 +96,7 @@ Contribution : Igor Biver, Victoria Pirlot, Luka Vincent, Maxence Thielgen, Alix
   - Voir des **justifications d'absence** ajoutées par les enseignants ou administrateurs.
   - Recevoir des notifications sur leur **statut d’assiduité**.
 
-### **3. Établissement éducatif (niveau institutionnel) :**
+### **3. Établissement éducatif :**
 - **Rôle : Bénéficiaire collectif des données et de l’automatisation.**
 - Utilise les données pour :
   - **Suivi administratif global** des présences.
