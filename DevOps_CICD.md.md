@@ -49,4 +49,4 @@ Ces automations permettent de minimiser les erreurs, de standardiser les pratiqu
 
 
 ### Outils de gestion de projet
-Liste et description des outils utilisés pour gérer le projet (Jira, Trello, etc.).
+Liste et description des outils utilisés pour gérer le projet se trouve dans la partie [Méthodologie](https://github.com/FaceX-Integration-Project-2024/FaceX/wiki/Methodologie.md)
