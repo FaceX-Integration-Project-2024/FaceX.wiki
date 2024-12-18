@@ -24,8 +24,9 @@ Le site est hébergé sur **Netlify**, une plateforme serverless offrant des per
 #### Description du processus de déploiement
 - **Automatisation :** Le dépôt Git (par exemple, sur GitHub) est connecté à Netlify. Chaque commit ou merge dans la branche principale déclenche automatiquement un nouveau déploiement.  
 - **Build process :** Netlify utilise la commande `vinxi build` (fournie par SolidStart) pour générer les fichiers statiques nécessaires.  
-- **Variables d'environnement :** Les variables `VITE_SUPABASE_URL` et `VITE_SUPABASE_ANON_KEY` sont injectées dans l'environnement de build pour configurer correctement l'accès à Supabase.  
-- **Scripts CI/CD :** Netlify intègre un pipeline CI/CD intégré pour automatiser le processus de build et de déploiement sans scripts supplémentaires. Des hooks personnalisés peuvent être ajoutés si des étapes spécifiques sont nécessaires (par exemple, nettoyage, tests automatisés, etc.).  
+- **Variables d'environnement :** Les variables `VITE_SUPABASE_URL` et `VITE_SUPABASE_ANON_KEY` sont injectées dans l'environnement de build pour configurer correctement l'accès à Supabase.
+- **Scripts CI/CD :** Netlify intègre un pipeline CI/CD intégré pour automatiser le processus de build et de déploiement sans scripts supplémentaires. Des hooks personnalisés peuvent être ajoutés si des étapes spécifiques sont nécessaires (par exemple, nettoyage, tests automatisés, etc.).
+- **Previews automatiques :** Lorsqu'une pull request est créée sur le dépôt Git, Netlify déploie automatiquement une **version de prévisualisation** (preview) du site. Cela permet de tester les changements dans un environnement isolé avant de les fusionner dans la branche principale.
 - **Rollback facile :** En cas de problème, Netlify propose un système de versions permettant de revenir instantanément à un déploiement précédent.
 
 Cette configuration garantit un déploiement rapide, performant et entièrement automatisé, tout en exploitant au maximum les fonctionnalités modernes de SolidStart et Supabase.
