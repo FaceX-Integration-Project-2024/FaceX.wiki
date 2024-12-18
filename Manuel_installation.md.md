@@ -86,7 +86,7 @@ Remplacez `<votre_url_supabase>` et `<votre_clé_supabase>` par les valeurs four
 
 #### a) Installer Node.js et PNPM
 
-- Si Node.js n'est pas encore installé, téléchargez-le [[ici](https://nodejs.org/)](https://nodejs.org/).
+- Si Node.js n'est pas encore installé, téléchargez-le [ici](https://nodejs.org/).
 - Installez PNPM en éxécutant la commande suivante dans le terminal :
 
 ```bash
@@ -120,7 +120,7 @@ Cela démarrera le serveur de développement. Vous pourrez accéder à l'applica
 ### Notes supplémentaires
 
 - **Problèmes courants :** Si vous rencontrez des erreurs lors de l'installation, vérifiez que vous avez les bonnes versions de Node.js et PNPM.
-- **Documentation :** Consultez la documentation officielle de [[PNPM](https://pnpm.io/)](https://pnpm.io/) et de [[Node.js](https://nodejs.org/)](https://nodejs.org/) pour plus d'informations.
+- **Documentation :** Consultez la documentation officielle de [PNPM](https://pnpm.io/) et de [Node.js](https://nodejs.org/) pour plus d'informations.
 - **Support :** En cas de problème, n'hésitez pas à ouvrir une issue sur le dépôt GitHub du projet.
 
 
