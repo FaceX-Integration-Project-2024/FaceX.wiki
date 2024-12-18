@@ -1,12 +1,9 @@
 # 8. Architecture / Schémas
 
 ### A. Schémas de fonctionnement
-Ajoutez ici les diagrammes de réseau, DB, UML, etc.
+![image](https://github.com/user-attachments/assets/ec630961-8792-4705-9e7f-5927e4ea084d)
 
-### B. Structure de l'application
-Explication de la manière dont les composants sont organisés.
-
-### C. Conception de la DB
+### B. Conception de la DB
 ![image](https://github.com/user-attachments/assets/feedb3c7-9712-46b6-aff3-5691a8a4855e)
 
 **Tables explication :**
@@ -20,6 +17,6 @@ Explication de la manière dont les composants sont organisés.
 - **Users :** Liste des users (étudiants/profs), avec leur nom, prénom, rôle, matricule, email et face_data
 - **Shedule :** Horaire des cours affin de créer les  class_block
 
-### D. API Documentation
+### C. API Documentation
 Notre documentions se fait dans supabase qui à une interface qui nous aide à gérer cela 
 https://supabase.com/dashboard/project/onhcyopzqgihsonkdwcb/api
