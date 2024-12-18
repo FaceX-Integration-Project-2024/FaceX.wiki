@@ -20,3 +20,10 @@ Ce projet m’a également permis de renforcer mes compétences en gestion d’�
 Dans le cadre de ce projet, j’ai fait preuve de polyvalence. J’ai commencé avec Python et terminé par le développement web. Toutes les étapes du projet étaient intéressantes, et j’ai acquis énormément de connaissances.
 Je me suis principalement occupé de la partie student_view du projet, et cela s’est globalement bien passé.
 L’ambiance du groupe était agréable et productive, avec tous les ingrédients nécessaires pour un bon travail d’équipe.
+
+## Lefevre Pierre-Louis
+
+Dans ce projet, j’ai conçu et implémenté le schéma de la base de données avec Supabase et me suis concentré sur la partie web, notamment la vue enseignant. J’ai développé des fonctionnalités clés comme le suivi des présences et des retards, configuré le routage principal avec SolidStart, et mis en place l’authentification via comptes Microsoft.
+J’ai également établi le déploiement automatique avec Netlify, des workflows GitHub Actions pour le type-checking et le linting, et un environnement de test avec Jest. Étant le plus expérimenté avec ce framework, j’ai pu guidé l’équipe sur SolidJS et assuré un code propre et une infrastructure solide tout au long du projet.
+
+Ce projet m’a apporté une expérience enrichissante tant sur le plan technique qu’humain. J’ai particulièrement apprécié l’ambiance de groupe et la collaboration, ce qui a renforcé mon plaisir à travailler sur des projets collectifs.
