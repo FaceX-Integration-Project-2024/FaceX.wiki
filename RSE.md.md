@@ -155,3 +155,45 @@ Le projet **FaceX** est cohérent avec plusieurs des **"R" de l'économie circul
   Les rapports et données collectées (présences, statistiques) ne sont pas seulement utilisés pour la gestion des absences, mais peuvent être **recyclés** pour d’autres finalités comme l’**analyse de l’assiduité**, la détection des tendances ou l’amélioration des pratiques pédagogiques.
 
 
+
+
+## **Le projet FaceX dans une démarche RSE (Responsabilité Sociétale des Entreprises)**
+
+### **1. Démarche RSE au niveau de sa conception**  
+**a. Éco-socio-conception**  
+- **Optimisation des ressources :**  
+  La conception de FaceX repose sur l’utilisation minimale de matériel physique (caméras et serveurs existants) afin de **réduire l’impact environnemental** lié à la production de nouveaux équipements.  
+  - **Réutilisation des infrastructures existantes :** Au lieu d’acquérir des technologies supplémentaires, FaceX peut tirer parti des caméras ou serveurs déjà présents dans l’établissement, limitant ainsi le gaspillage de ressources.  
+
+- **Faible consommation d’énergie :**  
+  Le projet favorise des solutions **énergétiquement optimisées** pour le traitement des données, en s'appuyant sur des algorithmes de reconnaissance faciale performants mais moins gourmands en calcul.  
+
+- **Respect de l'humain :**  
+  L’éco-socio-conception prend aussi en compte les **besoins sociaux des utilisateurs** (enseignants, élèves, administrateurs) en proposant un système intuitif qui facilite leur quotidien sans provoquer de résistance au changement.  
+
+**b. Cycle de vie Cradle to Cradle (C2C)**  
+- **Phase d’utilisation :**  
+  FaceX prolonge la durée de vie des infrastructures technologiques existantes tout en introduisant une solution logicielle durable. Cela évite le gaspillage de matériel tout en assurant une solution à long terme.  
+
+- **Fin de vie :**  
+  Le projet prévoit la possibilité de désinstaller le logiciel sans impact majeur sur les infrastructures physiques. Les données stockées peuvent être supprimées en respectant les exigences **RGPD**, garantissant un traitement éthique et responsable.
+
+
+### **2. Démarche RSE au niveau de sa fonctionnalité**  
+**a. Réduction de l’empreinte environnementale :**  
+- Le système favorise une transition vers une **numérisation complète**, alignée avec les objectifs d’une organisation écoresponsable.  
+
+**b. Amélioration du bien-être social :**  
+- **Optimisation du temps pour les enseignants :**  
+  Automatiser la gestion des présences permet aux enseignants de **se concentrer sur l’enseignement** et d'améliorer la qualité de l’éducation.
+
+- **Encouragement des interactions sociales :**  
+  En facilitant la **création de groupes dynamiques** ou le **tirage aléatoire d’élèves**, FaceX favorise une organisation pédagogique plus inclusive, encourageant les interactions et l’égalité entre les élèves.
+
+- **Accessibilité et transparence des données :**  
+  Les élèves bénéficient d’un **accès direct à leurs données personnelles** (présences, absences) de manière claire et sécurisée, renforçant la confiance et l’équité.  
+
+**c. Respect des régulations éthiques et juridiques :**  
+- Le projet intègre dès sa conception une **conformité stricte au RGPD** pour garantir la protection des données biométriques et personnelles des élèves.  
+- FaceX respecte le **droit à l’oubli** et permet une suppression transparente et sécurisée des données.
+
