@@ -1,4 +1,4 @@
-# 14. RSE
+# Comprendre les besoins de la/les cibles
 
 ## Profils Ciblés
 
@@ -89,3 +89,44 @@
 **Suivi en temps réel et transparence :**
 - Permettre un suivi en temps réel des retards et absences, accessible aussi bien aux enseignants qu’aux élèves.
 - Assurer une communication claire des informations d’assiduité entre toutes les parties (enseignants, élèves, administration).
+
+## Carte d'empathie
+
+
+# Démarche RSE 
+
+## **Lien entre le projet FaceX et les Objectifs de Développement Durable (ODD)**
+
+Le projet FaceX répond particulièrement à l'**Objectif de Développement Durable 4 : Assurer une éducation inclusive, équitable et de qualité, et promouvoir des opportunités d’apprentissage tout au long de la vie pour tous**.
+
+### **1. Favoriser l’inclusion et l’équité dans l’éducation**
+- **Reconnaissance universelle :**
+  - Le système de reconnaissance faciale assure que tous les élèves, sans distinction d’origine, de genre ou de statut social, sont pris en compte de manière équitable.
+  - En intégrant des outils pour gérer des groupes dynamiques ou en permettant le tirage aléatoire d’élèves, FaceX contribue à éviter les biais ou discriminations dans la participation aux activités de classe.
+
+- **Accessibilité et transparence :**
+  - Les élèves ont accès à leurs propres données de présence via une interface dédiée, ce qui favorise une gestion claire et équitable.
+  - Les enseignants peuvent adapter les groupes pour inclure des élèves ayant des besoins spécifiques ou nécessitant une attention particulière.
+
+### **2. Améliorer la qualité et la gestion de l’éducation**
+- **Gain de temps pour les enseignants :**
+  - En automatisant la gestion des présences, les enseignants peuvent se concentrer sur leurs tâches pédagogiques, améliorant ainsi la qualité de l’enseignement.
+  - Les rapports générés permettent d’identifier rapidement les élèves en difficulté (absences répétées, retards), afin de leur apporter un soutien personnalisé.
+
+- **Suivi précis et analyse des données :**
+  - Le suivi des présences en temps réel et les outils de reporting aident à identifier les tendances de fréquentation scolaire, facilitant les interventions pour améliorer l’engagement des élèves.
+
+### **3. Promouvoir un environnement social éducatif inclusif**
+- **Création de groupes dynamiques :**
+  - Les fonctionnalités permettant de former des groupes diversifiés encouragent les interactions sociales et la collaboration entre élèves, renforçant ainsi le sentiment d’appartenance et la diversité.
+
+- **Renforcement des interactions humaines :**
+  - L’affichage des photos et noms des élèves permet aux enseignants de mieux connaître leurs étudiants, renforçant les relations personnelles dans un cadre éducatif.
+
+### **4. Réduire les inégalités d’accès à l’éducation**
+- **Suivi des absences et des retards :**
+  - En identifiant rapidement les absences répétées, l’outil contribue à réduire l’abandon scolaire ou à prévenir les inégalités liées à des absences non signalées.
+  - Les données sont utilisées pour alerter l’administration, les enseignants et potentiellement les familles, ce qui améliore la continuité pédagogique.
+
+- **Éducation numérique et modernisation :**
+  - En introduisant des technologies modernes comme la reconnaissance faciale, FaceX contribue à moderniser l’éducation, rendant l’école plus attractive et adaptée aux exigences du XXIᵉ siècle.
