@@ -154,6 +154,20 @@ Contribution : Igor Biver, Victoria Pirlot, Luka Vincent, Maxence Thielgen, Alix
 - Permettre un suivi en temps réel des retards et absences, accessible aussi bien aux enseignants qu’aux élèves.
 - Assurer une communication claire des informations d’assiduité entre toutes les parties (enseignants, élèves, administration).
 
+
+## **Motivations :**
+- **Gagner du temps** : Réduire les tâches administratives pour se concentrer sur l’enseignement.
+- **Encourager la présence** : Inciter les élèves à être plus réguliers en cours.
+- **Innovation** : Moderniser les pratiques pour aligner l'école avec les outils numériques actuels.
+
+## **Freins :**
+- **Intrusion dans la vie privée** : Peur que les données biométriques soient mal utilisées ou collectées à des fins non légitimes.
+- **Crainte des bugs** : Peur des erreurs dans la reconnaissance faciale (absence incorrecte, mauvaises évaluations).
+- **Complexité perçue** : Appréhension sur l’adoption et l’utilisation du système.
+
+
+
+
 ## Carte d'empathie
 
 
@@ -203,7 +217,17 @@ Pourrait créer des bouchons en arrivant à l’école donc perdre du temps pour
 
 
 
+## Préoccupation environnementale ou sociétale des cibles**
 
+### **Préoccupation environnementale :**
+- **Optimisation des ressources** : Limiter l’impact numérique (réduction des flux de données, suppression immédiate des données après traitement).
+- **Dématérialisation** : Réduire la consommation de papier en numérisant la gestion des présences.
+- **Utilisation raisonnée de l’énergie** : Exploiter des technologies économes, comme le traitement en local (edge computing) pour minimiser la consommation énergétique.
+
+### **Préoccupation sociétale :**
+- **Respect de la vie privée** : Assurer la conformité avec le RGPD et garantir une transparence sur l’utilisation des données biométriques.
+- **Inclusion** : Proposer un outil accessible à tous (interface intuitive, compatibilité avec les technologies d’assistance).
+- **Amélioration des relations sociales** : Encourager la collaboration entre élèves via la création de groupes dynamiques et la socialisation.  
 
 
 
