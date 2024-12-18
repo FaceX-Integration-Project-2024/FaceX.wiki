@@ -1,4 +1,4 @@
-# 13. RDPD
+# 13. RGPD
 
 Afin de garantir la conformité de notre projet avec le RGPD, la réglementation européenne sur la protection des données, plusieurs points doivent être pris en compte lors de sa mise en place.
 
