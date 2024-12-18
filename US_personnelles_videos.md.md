@@ -4,4 +4,4 @@
 1. **Gaetan Carbonnelle** : [Lien vers la User Story](https://github.com/orgs/FaceX-Integration-Project-2024/projects/3/views/1?filterQuery=epic%3A%22EPIC+2%22&pane=issue&itemId=82407935) | [Lien vers la vidéo](https://youtu.be/yzNvsCUZuFg)
 2. **Delcroix Brice** ! [Lien vers la US Story](https://github.com/orgs/FaceX-Integration-Project-2024/projects/3/views/3?pane=issue&itemId=81724375) | [Lien vers la vidéo](https://youtu.be/M9aVLaix-Fc)
 3. **Delcorte Maxime** : [Lien vers la User Story](https://github.com/orgs/FaceX-Integration-Project-2024/projects/3/views/1?filterQuery=assignee%3Amaxcorte&pane=issue&itemId=88982016)
-4. **Charlier Aloïs** : [Lien vers la User Story](https://github.com/orgs/FaceX-Integration-Project-2024/projects/3/views/1?pane=issue&itemId=87208469)
+4. **Charlier Aloïs** : [Lien vers la User Story](https://github.com/orgs/FaceX-Integration-Project-2024/projects/3/views/1?pane=issue&itemId=87208469) | [Lien vers la vidéo](https://youtu.be/JiC52hEV138)
