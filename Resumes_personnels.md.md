@@ -33,3 +33,9 @@ Ce projet m’a apporté une expérience enrichissante tant sur le plan techniqu
 Dans le cadre de ce projet, j’ai été responsable de la création et de la gestion des groupes, ainsi que de l’affichage des personnes détectées sur un écran lcd via un programme en Python. J’ai conçu et implémenté un système permettant de structurer les groupes de manière aléatoire et intuitive, tout en m’assurant que l’affichage soit clair et adapté aux besoins des utilisateurs.
 
 Ce projet m’a permis de renforcer mes compétences en programmation Python, notamment en manipulation de données et en création d’interfaces. J’ai également apprécié collaborer avec l’équipe dans un cadre agile, ce qui m’a aidé à mieux comprendre les interactions entre les différentes parties d’un projet et à améliorer ma communication technique.
+
+## Loan Istas
+
+Ce projet a été une expérience très enrichissante pour moi, tant sur le plan technique que personnel. J’ai eu l’opportunité d’apprendre de nouveaux langages de programmation, ce qui a élargi mes compétences et m’a permis de mieux comprendre les différents aspects du développement web. J’ai également apprécié travailler sur ce projet avec ce groupe, où l’entraide et la collaboration ont créé une dynamique de travail très positive et motivante.
+
+Dans le cadre de mes contributions, je me suis concentré(e) sur le développement et l’amélioration des fonctionnalités web, en veillant à leur intégration avec l’ensemble du projet. J’ai également participé à l’optimisation des interfaces utilisateur pour garantir une expérience fluide et intuitive. Ces tâches m’ont permis de m’améliorer significativement en programmation et de mieux appréhender les défis techniques liés à ce domaine.
