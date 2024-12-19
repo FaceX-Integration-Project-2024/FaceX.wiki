@@ -27,3 +27,9 @@ Dans ce projet, j’ai conçu et implémenté le schéma de la base de données 
 J’ai également établi le déploiement automatique avec Netlify, des workflows GitHub Actions pour le type-checking et le linting, et un environnement de test avec Jest. Étant le plus expérimenté avec ce framework, j’ai pu guidé l’équipe sur SolidJS et assuré un code propre et une infrastructure solide tout au long du projet.
 
 Ce projet m’a apporté une expérience enrichissante tant sur le plan technique qu’humain. J’ai particulièrement apprécié l’ambiance de groupe et la collaboration, ce qui a renforcé mon plaisir à travailler sur des projets collectifs.
+
+## Aloïs Charlier
+
+Dans le cadre de ce projet, j’ai été responsable de la création et de la gestion des groupes, ainsi que de l’affichage des personnes détectées sur un écran lcd via un programme en Python. J’ai conçu et implémenté un système permettant de structurer les groupes de manière aléatoire et intuitive, tout en m’assurant que l’affichage soit clair et adapté aux besoins des utilisateurs.
+
+Ce projet m’a permis de renforcer mes compétences en programmation Python, notamment en manipulation de données et en création d’interfaces. J’ai également apprécié collaborer avec l’équipe dans un cadre agile, ce qui m’a aidé à mieux comprendre les interactions entre les différentes parties d’un projet et à améliorer ma communication technique.
